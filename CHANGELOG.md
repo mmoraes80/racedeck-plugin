@@ -1,3 +1,7 @@
+## 1.0.0-RC11 — controlled binary update test
+
+- Version-only target for RC10. Verify fresh release discovery, notification, Skip, and the complete GitHub binary update.
+
 ## 1.0.0-RC10 — update discovery and notification reliability
 
 - Fetch the signed GitHub metadata pair via a new cache-busting identifier for each attempt. Retry once when a signature mismatch may indicate publication during a check; never use unsigned metadata.
