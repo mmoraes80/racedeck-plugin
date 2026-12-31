@@ -1,2 +1,2 @@
 # racedeck-plugin
-SimHub integration for FIFINE AmpliGame D6
+Unofficial FIFINE AmpliGame D6 Stream Dock plugin for SimHub
