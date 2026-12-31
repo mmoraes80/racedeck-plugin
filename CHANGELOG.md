@@ -1,3 +1,7 @@
+## 1.0.0-RC9 — controlled binary update test
+
+- Version-only target for RC8. Verify the complete GitHub binary update and retained personal configuration.
+
 ## 1.0.0-RC8 — binary GitHub releases, branding and troubleshooting
 
 - Replace the local source-based update transport with signed GitHub release metadata and a precompiled, flat portable ZIP. No compiler, source files or package scripts are used on the customer PC.
