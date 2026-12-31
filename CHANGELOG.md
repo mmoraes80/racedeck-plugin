@@ -1,6 +1,15 @@
+## 1.0.0-RC12 — automatic update activation on startup and return
+
+- Check for signed GitHub metadata when the actual RaceDeck control is loaded, shown or revisited from another SimHub section; no last-check cooldown on navigation. Coalesce overlapping checks.
+- Schedule a check two seconds after initialization, with recovery attempts at 12 and 45 seconds when no newer verified release is known. Keep the five-minute background schedule even if the plugin is not visible.
+- Add a lightweight, loaded-view activation pulse to repaint a changed update state even if an event was missed; no repeated network request or repaint on unchanged pulses.
+- Log the trigger of each check (startup, startup retry, startup final retry, view, periodic, manual). Add activation and revision regression tests to the developer verifier.
+- Keep the confirmed working RC10 banner design, manual check, persistent Skip, signed metadata and RC9 installation/restart mechanism, settings, and artwork unchanged.
+- Developer utility optionally produces RC13 as the version-only release for verifying automatic checks and banner behavior. Windows compilation and live testing required.
+
 ## 1.0.0-RC11 — controlled binary update test
 
-- Version-only target for RC10. Verify fresh release discovery, notification, Skip, and the complete GitHub binary update.
+- Version-only target for RC10. The developer confirmed RC10 recognizes RC11 and displays the update banner after a manual check. Settings were retained; automatic discovery on startup and view return required further work.
 
 ## 1.0.0-RC10 — update discovery and notification reliability
 
