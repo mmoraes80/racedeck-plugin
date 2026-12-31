@@ -1,3 +1,7 @@
+## 1.0.0-RC15 — controlled binary update test
+
+- Version-only target for RC14. Verify exact release and ZIP availability, queued checks, startup and view notification, Skip, and withdrawal handling.
+
 ## 1.0.0-RC14 — installation activation, demo licenses, theme-aware branding and update reliability
 
 - Add RD2 creator-signed RSA-3072/SHA-256 licensing. Create Request exports the registered email and public installation fingerprint; the private License Manager v1.3 issues an installation-bound Lifetime or Demo license. Ordinary updates retain the protected licensing files. A fresh user-data installation needs a new request; verified lifetime purchasers may receive unlimited personal activations. Preserve the original creator key. RD1 test licenses require reissue, with profiles, preferences and installed add-ons preserved.
