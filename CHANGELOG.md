@@ -1,6 +1,16 @@
+## 1.0.0-RC10 — update discovery and notification reliability
+
+- Fetch the signed GitHub metadata pair via a new cache-busting identifier for each attempt. Retry once when a signature mismatch may indicate publication during a check; never use unsigned metadata.
+- Keep the last verified version and full changelog visible while checking or after a failed check. Use a 30-second network cancellation deadline and independent UI-state watchdog; ignore any late worker completion. Enable installation only after a successful check.
+- Observe the loaded RaceDeck settings root for both update surfaces, rather than the initially collapsed banner. Check at startup, on reopening settings when stale, and every five minutes while SimHub runs. Retain version-based Skip.
+- Update status, timestamp and buttons on the UI dispatcher. Batch changelog text into sections to avoid rebuilding thousands of WPF inline elements; retain the entire history.
+- Tighten the transparent sidebar logo frame to make the existing mark slightly larger, maintaining the proportions and native SimHub sidebar layout.
+- Preserve the RC9-tested portable installation, backup, signature/SHA-256 verification, and normal SimHub restart mechanism. Device functions, licensing and personal settings are unchanged.
+- Developer utility can optionally generate an RC11 version-only test target. Windows compilation and live UI verification required.
+
 ## 1.0.0-RC9 — controlled binary update test
 
-- Version-only target for RC8. Verify the complete GitHub binary update and retained personal configuration.
+- Version-only target for RC8. The developer confirmed the GitHub binary update, automatic installation and SimHub restart worked. A manual check after restart was needed to recognize the new release; the notification banner did not appear. RC10 addresses these issues.
 
 ## 1.0.0-RC8 — binary GitHub releases, branding and troubleshooting
 
