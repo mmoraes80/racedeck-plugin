@@ -1,3 +1,7 @@
+## 1.0.0-RC13 — controlled binary update test
+
+- Version-only target for RC12. Verify startup and view-reentry update discovery, notification, Skip, and the complete GitHub binary update.
+
 ## 1.0.0-RC12 — automatic update activation on startup and return
 
 - Check for signed GitHub metadata when the actual RaceDeck control is loaded, shown or revisited from another SimHub section; no last-check cooldown on navigation. Coalesce overlapping checks.
