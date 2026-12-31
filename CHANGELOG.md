@@ -1,6 +1,16 @@
-## 1.0.0-RC13 — controlled binary update test
+## 1.0.0-RC14 — installation activation, demo licenses, theme-aware branding and update reliability
 
-- Version-only target for RC12. Verify startup and view-reentry update discovery, notification, Skip, and the complete GitHub binary update.
+- Add RD2 creator-signed RSA-3072/SHA-256 licensing. Create Request exports the registered email and public installation fingerprint; the private License Manager v1.3 issues an installation-bound Lifetime or Demo license. Ordinary updates retain the protected licensing files. A fresh user-data installation needs a new request; verified lifetime purchasers may receive unlimited personal activations. Preserve the original creator key. RD1 test licenses require reissue, with profiles, preferences and installed add-ons preserved.
+- Demo licenses use a signed final-valid UTC date, fresh HTTPS UTC verification at startup/import/resume plus a ten-minute background refresh, monotonic elapsed time, and automatic suspension when expired or online verification fails. A successful fresh check restores unexpired demo access. Lifetime license activation and use require no online check. License Management shows current edition/status and demo expiration immediately. Remove License is removed; lifetime activation is one-way, demo licenses may be replaced.
+- Restore automatic SimHub theme coloring for the existing RaceDeck logo via separate foreground and accent opacity masks. Trim the visible logo bounds to match the version/description's left alignment without a fixed background or design change. Sidebar illustration remains unchanged.
+- Verify signed metadata and the exact published GitHub release tag and portable ZIP asset before offering an update. Draft or missing releases, missing assets, and unavailable signed metadata clear the available version and banner. Temporary network or GitHub API restrictions remain retryable errors.
+- Check for Updates stays enabled during metadata requests; repeat clicks queue at most one follow-up. While installation is prepared, checks remain disabled. Defer and coalesce UI rendering, retaining the 30-second watchdog and rejecting late results.
+- Retain RC12 startup/view notifications, version-specific Skip, signed ZIP/hash verification, rollback and SimHub restart workflow. Add RC15 as an optional version-only test target.
+- No physical transport or action editor redesign. Windows compilation and live testing required, including Wine/Bottles compatibility. Installation binding and online time are not immune to deliberate client tampering. Public time and GitHub endpoints are external dependencies.
+
+## 1.0.0-RC13 — controlled update test
+
+- Version-only target for RC12. Startup and view check triggers, banner display and Skip persistence across restart were confirmed; skipped RC13 stayed available in the Updates tab. The developer also identified stale signed metadata referencing withdrawn GitHub releases and intermittent check-button responsiveness.
 
 ## 1.0.0-RC12 — automatic update activation on startup and return
 
