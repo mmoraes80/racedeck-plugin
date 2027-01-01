@@ -1,3 +1,9 @@
+## 1.0.0-RC18 — Virtual RaceDeck device icon
+
+- Give Virtual RaceDeck a dedicated monitor icon in SimHub's native Devices tab and add-device selector. Reuse the Explorer monitor geometry with a contrast outline and embed the asset in the plugin DLL. Keep native custom device picture support.
+- No changes to the physical device, device IDs, independent/synchronized behavior, configuration data, licensing, telemetry refresh or portable payload layout.
+- Windows compilation and native Devices-tab visual testing are required.
+
 ## 1.0.0-RC17 — dedicated Options and isolated device configuration
 
 - Rename Physical RaceDeck to RaceDeck in Explorer and add space between the device glyph and label. Show Virtual RaceDeck only if enabled in Independent mode; synchronized mode uses the existing RaceDeck tree without a duplicate branch.
