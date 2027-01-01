@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Unofficial SimHub integration for the FIFINE AmpliGame D6</strong><br>
+  <strong>Unofficial SimHub integration for the FIFINE AmpliGame D6 Stream Dock</strong><br>
   Make your stream dock part of your sim racing setup — or use a touchscreen with Virtual RaceDeck.
 </p>
 
