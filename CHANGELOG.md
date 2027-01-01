@@ -1,3 +1,13 @@
+## 1.0.0-RC20 — developer resources, device visibility and rollback
+
+- Rename Device Settings to Button Settings; existing page markers remain unchanged. Replace the device-root selection dot with radio controls for RaceDeck / Virtual RaceDeck.
+- Add GitHub Repository next to Join the Discord and SDK Documentation under General. Replace local Add-on Folder with Browse Add-ons (GitHub); Import Add-on remains Pro-gated. No integrated store yet (planned for RC21).
+- Filter the native SimHub Devices collection view when Virtual RaceDeck is disabled or synchronized alongside the physical deck. Retain its registered instance, identity, configuration, custom name/picture and mappings. Restore its display for Independent or synchronized virtual-only mode. Verify the native filter and empty state in SimHub; no device deletion.
+- Extend version matching and publisher validation to alpha#, beta#, RC# and unsuffixed stable. Preserve one shared channel and strict numerical/stage upgrade ordering. Same signed latest-release schema for RC19 compatibility.
+- Add Latest Stable Version and Rollback to Stable. Read an independent signed stable pointer, reject non-stable targets and unpublished/prerelease assets, revalidate at installation, retain protected profiles and license, create local configuration and binary backups, and suppress the declined development release until a newer version is published.
+- Stable publisher builds additionally emit stable.json/stable.sig. Never overwrite these during pre-release publication. No stable release exists yet; rollback is disabled until an older official stable release is available.
+- No changes to USB transport, virtual dashboard rendering, license issuer, Add-on API, or the existing portable file allowlist. Windows compilation and live integration testing are required.
+
 ## 1.0.0-RC19 — physical enable/disable, virtual-only and add-on picker
 
 - Add the FIFINE AmpliGame D6 card at the top of RaceDeck Options. Turn off physical USB and suspend its related settings, input and transport without deleting configuration or automatically re-enabling hardware when virtual mode changes.
