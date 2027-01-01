@@ -20,11 +20,11 @@
 
 <table>
 <tr>
-<td width="30%" align="center"><img src="assets/fifine-d6.png" width="190" alt="FIFINE AmpliGame D6 physical stream dock"></td>
+<td width="30%" align="center"><img src="assets/fifine-d6.png" width="150" alt="FIFINE AmpliGame D6 physical stream dock"></td>
 <td><strong>RaceDeck</strong><br>Connect your FIFINE AmpliGame D6 to SimHub. Control its 15 LCD buttons and RGB ring, organize your pages and display live racing information.</td>
 </tr>
 <tr>
-<td align="center"><img src="assets/virtual-racedeck.png" width="190" alt="Virtual RaceDeck"><br><strong>Virtual RaceDeck</strong><br>(PRO version)</td>
+<td align="center"><img src="assets/virtual-racedeck.png" width="150" alt="Virtual RaceDeck"><br><strong>Virtual RaceDeck</strong><br>(PRO version)</td>
 <td>Open RaceDeck on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own pages, actions and settings. No physical D6 is required for virtual operation.</td>
 </tr>
 </table>
