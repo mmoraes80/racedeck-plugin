@@ -1,0 +1,222 @@
+{
+  "Id": "api2-example",
+  "Name": "API 2 Example",
+  "Version": "1.0.0",
+  "Api": 2,
+  "Icon": "clock",
+  "Actions": [
+    {
+      "Id": "custom-label",
+      "Name": "Custom label",
+      "Fields": [
+        {
+          "Id": "Message",
+          "Label": "Label",
+          "Kind": "text",
+          "Default": "HELLO",
+          "MaxLength": 16
+        },
+        {
+          "Id": "Font",
+          "Label": "Font",
+          "Kind": "font",
+          "Default": "Consolas"
+        },
+        {
+          "Id": "Style",
+          "Label": "Style",
+          "Kind": "choice",
+          "Default": "Bold",
+          "Options": [
+            "Regular",
+            "Bold",
+            "Italic",
+            "Bold Italic"
+          ]
+        },
+        {
+          "Id": "Horizontal",
+          "Label": "Horizontal",
+          "Kind": "choice",
+          "Default": "Center",
+          "Options": [
+            "Left",
+            "Center",
+            "Right"
+          ]
+        },
+        {
+          "Id": "Vertical",
+          "Label": "Vertical",
+          "Kind": "choice",
+          "Default": "Center",
+          "Options": [
+            "Top",
+            "Center",
+            "Bottom"
+          ]
+        },
+        {
+          "Id": "Size",
+          "Label": "Font size",
+          "Kind": "integer",
+          "Default": 48,
+          "Min": 8,
+          "Max": 90
+        },
+        {
+          "Id": "Color",
+          "Label": "Font color",
+          "Kind": "color",
+          "Default": "#FFFFFF"
+        },
+        {
+          "Id": "Background",
+          "Label": "Background color",
+          "Kind": "color",
+          "Default": "#000000"
+        },
+        {
+          "Id": "Fit",
+          "Label": "Auto-fit",
+          "Kind": "boolean",
+          "Default": true
+        }
+      ],
+      "Background": {
+        "Field": "Background"
+      },
+      "Layers": [
+        {
+          "Text": {
+            "Field": "Message"
+          },
+          "Font": {
+            "Field": "Font"
+          },
+          "Style": {
+            "Field": "Style"
+          },
+          "Size": {
+            "Field": "Size"
+          },
+          "Color": {
+            "Field": "Color"
+          },
+          "Horizontal": {
+            "Field": "Horizontal"
+          },
+          "Vertical": {
+            "Field": "Vertical"
+          },
+          "Fit": {
+            "Field": "Fit"
+          }
+        }
+      ]
+    },
+    {
+      "Id": "weekday",
+      "Name": "Weekday",
+      "Fields": [
+        {
+          "Id": "Font",
+          "Label": "Font",
+          "Kind": "font",
+          "Default": "Consolas"
+        },
+        {
+          "Id": "Style",
+          "Label": "Style",
+          "Kind": "choice",
+          "Default": "Bold",
+          "Options": [
+            "Regular",
+            "Bold",
+            "Italic",
+            "Bold Italic"
+          ]
+        },
+        {
+          "Id": "Horizontal",
+          "Label": "Horizontal",
+          "Kind": "choice",
+          "Default": "Center",
+          "Options": [
+            "Left",
+            "Center",
+            "Right"
+          ]
+        },
+        {
+          "Id": "Vertical",
+          "Label": "Vertical",
+          "Kind": "choice",
+          "Default": "Center",
+          "Options": [
+            "Top",
+            "Center",
+            "Bottom"
+          ]
+        },
+        {
+          "Id": "Size",
+          "Label": "Font size",
+          "Kind": "integer",
+          "Default": 48,
+          "Min": 8,
+          "Max": 90
+        },
+        {
+          "Id": "Color",
+          "Label": "Font color",
+          "Kind": "color",
+          "Default": "#FFFFFF"
+        },
+        {
+          "Id": "Background",
+          "Label": "Background color",
+          "Kind": "color",
+          "Default": "#000000"
+        },
+        {
+          "Id": "Fit",
+          "Label": "Auto-fit",
+          "Kind": "boolean",
+          "Default": true
+        }
+      ],
+      "Background": {
+        "Field": "Background"
+      },
+      "Layers": [
+        {
+          "Text": {
+            "Time": "ddd"
+          },
+          "Font": {
+            "Field": "Font"
+          },
+          "Style": {
+            "Field": "Style"
+          },
+          "Size": {
+            "Field": "Size"
+          },
+          "Color": {
+            "Field": "Color"
+          },
+          "Horizontal": {
+            "Field": "Horizontal"
+          },
+          "Vertical": {
+            "Field": "Vertical"
+          },
+          "Fit": {
+            "Field": "Fit"
+          }
+        }
+      ]
+    }
+  ]
+}
