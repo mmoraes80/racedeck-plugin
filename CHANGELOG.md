@@ -1,3 +1,11 @@
+## 1.0.0-RC19 — physical enable/disable, virtual-only and add-on picker
+
+- Add the FIFINE AmpliGame D6 card at the top of RaceDeck Options. Turn off physical USB and suspend its related settings, input and transport without deleting configuration or automatically re-enabling hardware when virtual mode changes.
+- Hide the disabled physical Explorer branch. When only synchronized Virtual RaceDeck is enabled, expose the shared physical layout as Virtual RaceDeck and keep the original IDs and data. Independent mode continues to use its own layout and controls. Register the virtual native device when it is the sole active presentation; preserve existing native device entries.
+- Match the active Explorer device dot to the page-indicator dot size. Use a larger current RaceDeck brand mark for the virtual native Devices thumbnail while retaining SimHub's custom-picture precedence.
+- Improve the add-on picker with *.rdplugin and *.rdplugin.zip and an All files option; the manifest-only package parser, API and license authorization are unchanged.
+- Preserve physical live transport batching, virtual compositor cadence, licensing formats and signing keys. No automated email or purchasing workflow is included. Windows compilation/runtime testing required.
+
 ## 1.0.0-RC18 — Virtual RaceDeck device icon
 
 - Give Virtual RaceDeck a dedicated monitor icon in SimHub's native Devices tab and add-device selector. Reuse the Explorer monitor geometry with a contrast outline and embed the asset in the plugin DLL. Keep native custom device picture support.
