@@ -1,6 +1,14 @@
-## 1.0.0-RC15 — controlled binary update test
+## 1.0.0-RC16 — parallel Virtual RaceDeck, device Explorer and virtual refresh
 
-- Version-only target for RC14. Verify exact release and ZIP availability, queued checks, startup and view notification, Skip, and withdrawal handling.
+- Virtual RaceDeck Pro supports Synchronized mode (the existing shared device layout) or Independent mode (its own 15-button native host, pages/folders, profiles, RGB, wallpaper, sleep and navigation state). Separate SimHub host IDs and a separate device descriptor make Virtual RaceDeck available in Devices; its actual native editor grouping must be verified on Windows.
+- RaceDeck Explorer shows Physical RaceDeck as a top-level branch. Enabling Virtual RaceDeck automatically adds its branch. In Synchronized mode its pages mirror the physical branch; in Independent mode they come from the virtual profile. Click either branch or a page/folder to select its editing context without stopping the other device. Preserve per-device page order, nested folders, Home markers, search, and expand/collapse.
+- Virtual rendering targets a 25 ms cadence (up to 40 frames per second) instead of 40 ms. Dash Studio image and touch binding minimum refresh intervals are also 25 ms. Honor the live coalescing deadline, reuse identical decoded faces and publish all 15 buttons plus ring in one complete image. The existing illustration, aspect ratio, touch positions and physical USB loop remain unchanged.
+- Add RaceDeck Community and Join the Discord immediately above License Management, accessible to both editions. Preserve RD2 license activation and publisher keys, add-on catalog and update workflow; existing physical data remains in NativeBridge, independent data in VirtualBridge.
+- Include an optional RC17 version-only test package, with source validation and a dedicated RC16 test checklist. Windows compilation, actual device registration, simultaneous input and live Dash Studio performance remain to be tested.
+
+## 1.0.0-RC15 — controlled update test
+
+- Version-only RC14 target. Developer confirmed existing Pro activation persisted through update and restart, theme-aware logo alignment, update banner and responsive manual check. Cross-installation, demo expiry and withdrawn-release tests remain pending.
 
 ## 1.0.0-RC14 — installation activation, demo licenses, theme-aware branding and update reliability
 
