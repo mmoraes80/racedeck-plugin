@@ -16,4 +16,4 @@ The interactive guide includes a searchable navigation menu, worked examples, an
 
 ## Current API
 
-API 2 is a bounded, data-only display API for text, clock/date expressions, fields and layered display layouts. It does not execute third-party DLLs or scripts, access telemetry, perform arbitrary network or filesystem operations, or register custom press handlers. This documentation targets RaceDash 1.0.0-RC23.
+API 2 is a bounded, data-only display API for text, clock/date expressions, fields and layered display layouts. It does not execute third-party DLLs or scripts, access telemetry, perform arbitrary network or filesystem operations, or register custom press handlers. This documentation targets RaceDash 1.0.0-beta1.

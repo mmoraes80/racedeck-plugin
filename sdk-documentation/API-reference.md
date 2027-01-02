@@ -1,6 +1,6 @@
 # RaceDash Add-on API 2.0 — declarative display add-ons (experimental)
 
-**API 2 was introduced in RaceDash 0.9.125. This guide targets RaceDash 1.0.0-RC23; importing compatible third-party add-ons is free in both editions.** The built-in IDs `scene-navigation` and `media-controls` are additionally reserved in RC21. An API 2 package is a ZIP named `.rdplugin`
+**API 2 was introduced in RaceDash 0.9.125. This guide targets RaceDash 1.0.0-beta1; importing compatible third-party add-ons is free in both editions.** The built-in IDs `scene-navigation` and `media-controls` are additionally reserved in RC21. An API 2 package is a ZIP named `.rdplugin`
 with exactly one root `manifest.json` (maximum 65,536 bytes, no other entries).
 Use the Add-ons tab to import it and restart SimHub. Replacement is keyed by
 the stable manifest `Id`, not filename or version. Keep action and field IDs
