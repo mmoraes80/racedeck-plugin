@@ -20,7 +20,7 @@
 
 <table>
 <tr>
-<td width="30%" align="center"><img src="assets/fifine-d6.png" width="150" alt="FIFINE AmpliGame D6 physical stream dock"><br><strong>FIFINE AmpliGame D6 Stream Controller Deck</strong></td>
+<td width="30%" align="center"><img src="assets/fifine-d6.png" width="150" alt="FIFINE AmpliGame D6 physical stream dock"><br><strong>FIFINE AmpliGame D6<br>Stream Controller Deck</strong></td>
 <td><strong>RaceDeck</strong><br>Connect your FIFINE AmpliGame D6 to SimHub. Control its 15 LCD buttons and RGB ring, organize your scenes, pages and folders and display live racing information.</td>
 </tr>
 <tr>
