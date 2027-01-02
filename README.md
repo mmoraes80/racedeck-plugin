@@ -14,7 +14,7 @@
   <a href="https://github.com/mmoraes80/racedash-plugin/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
-> **RaceDash 1.0.0-RC23 — release candidate.** RaceDash is the new name of the existing project. Existing compatible profiles, mappings, add-ons and licenses are retained by the transition update. Features may change before the first stable release.
+> **RaceDash 1.0.0-beta1 — beta release.** This is the new RaceDash baseline. Upgrading from a previous release requires a one-time manual installation and, for Pro users, a new activation. Features may change before the first stable release.
 
 ## One RaceDash. Two ways to use it.
 
@@ -56,7 +56,7 @@ Enjoy the complete physical RaceDash experience for free, including the external
 
 **RaceDash Pro is planned as a one-time purchase with a lifetime personal license. Unlimited personal installations are allowed; a fresh installation may require a new activation.**
 
-During release-candidate testing, contact the RaceDash community for licensing information. Public purchase and checkout details will be announced separately.
+During beta testing, contact the RaceDash community for licensing information. Public purchase and checkout details will be announced separately.
 
 ## Add-ons and the developer SDK
 
@@ -73,12 +73,12 @@ RaceDash is designed to grow with its community. Import compatible `.rdplugin` p
 **Requirements:** Windows with SimHub installed, and a FIFINE AmpliGame D6 for physical operation. Virtual RaceDash requires Pro and a device able to open SimHub Dash Studio.
 
 1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download the RaceDash portable release ZIP, when available.
-2. Exit SimHub and close the FIFINE companion software if it controls the device.
-3. Extract the DLL and bundled folders into the SimHub installation folder, preserving their structure.
+2. Completely exit SimHub and close the FIFINE companion software if it controls the device. If upgrading from a previous release, back up your settings and remove the previous plugin DLL, runtime folder and virtual dashboard template before installing beta1.
+3. Extract the compiled portable ZIP into the SimHub installation folder, preserving the structure of the DLL and bundled folders.
 4. Start SimHub, open RaceDash and enable the device. Configure the buttons, add-ons and options.
-5. For Pro, open **Options → License Management** and follow the activation instructions provided with your license.
+5. For Pro, open **Options → License Management**, create an activation request and import your issued license. Previous licenses require reissuance for this beta.
 
-RaceDash uses a portable package — no separate installer is required. Check for later releases in the **Updates** tab. RC23 uses a legacy-named signed bridge asset so previous installations can update automatically; do not rename that ZIP.
+RaceDash uses a portable package — no separate installer is required. After the one-time manual installation of beta1, check for later signed releases in the **Updates** tab. Do not rename the compiled release ZIP.
 
 ## Community and support
 
@@ -90,4 +90,4 @@ Share your layouts, suggest features, get help and connect with other RaceDash u
 
 ---
 
-<p align="center">RaceDash Plugin @ 2027<br>Independent, unofficial integration. Not affiliated with FIFINE or SimHub.</p>
+<p align="center">RaceDash · MM SimRacing<br>Independent, unofficial integration. Not affiliated with FIFINE or SimHub.</p>
