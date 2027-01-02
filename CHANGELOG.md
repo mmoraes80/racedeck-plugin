@@ -1,3 +1,12 @@
+## 1.0.0-beta6 — Virtual RaceDash XL and display rendering
+
+- Configurable device geometry: Standard 5 × 3 and independent XL 8 × 4. Physical and synchronized virtual remain 15 keys. XL keeps ordinal slots 1–15, and saves slots 16–32 when switching back to Standard.
+- Change the independent layout in Options → Virtual RaceDash; restart SimHub to rebuild native hosts safely. Existing device IDs, settings and licenses remain unchanged.
+- Native Dash Studio display templates now use one pre-rasterized viewport image and matching static touch groups for fit/full-screen and Standard/XL. The standard 16:9 view and up to three recently requested aspect ratios are published. Reopen or reload the dashboard after updating; if the wrong aspect ratio is selected, choose the appropriate native variant. Actual full-screen operation remains subject to the SimHub renderer and client display.
+- Extend editor, folder/scene navigation, native button snapshots, profile storage/transfer and virtual frame/input handling for 32 slots; keep FIFINE HID transport fixed at 15. Original FIFINE ZIP profile preview remains Standard-only.
+- Use general RaceDash product description and document planned MiraBox/VSDinside, AJAZZ and ULANZI device families. No new physical device drivers are included.
+- Windows compilation, native dashboard rendering, touchscreen input and performance require verification on SimHub.
+
 ## 1.0.0-beta5 — Discord connector and add-on restart diagnostics
 
 - Added an optional, free Discord desktop RPC connector. Import the matching Discord community package (beta5 or later). OAuth authorization is required; direct voice commands require Discord-approved access or tester permission.

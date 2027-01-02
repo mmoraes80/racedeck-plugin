@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Unofficial SimHub integration for the FIFINE AmpliGame D6 Stream Controller Deck</strong><br>
+  <strong>SimHub integration for compatible stream controllers</strong><br>
   Make your stream dock part of your sim racing setup — or use a touchscreen with Virtual RaceDash.
 </p>
 
@@ -14,7 +14,7 @@
   <a href="https://github.com/mmoraes80/racedash-plugin/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
-> **RaceDash 1.0.0-beta5 — beta release.** Update directly from beta4 using the signed RaceDash updater. Older pre-beta installations require a one-time manual migration. Features may change before the first stable release. Beta5 introduces an experimental direct Discord connector and improved add-on restart diagnostics.
+> **RaceDash 1.0.0-beta6 — beta release.** Update directly from beta5 using the signed RaceDash updater. Older pre-beta installations require a one-time manual migration. Features may change before the first stable release. Beta6 introduces experimental independent Virtual RaceDash XL (32 buttons) and revised full-screen rendering.
 
 ## One RaceDash. Two ways to use it.
 
@@ -25,7 +25,7 @@
 </tr>
 <tr>
 <td align="center"><img src="assets/virtual-racedash.png" width="150" alt="Virtual RaceDash logo"><br><strong>Virtual RaceDash</strong><br><img src="assets/pro.svg" alt="PRO" width="48"></td>
-<td>Open a Virtual RaceDash on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own scenes, pages, actions and settings. No physical device is required for virtual operation. Optional Full Screen Mode adapts the layout to supported display ratios (SimHub selects the closest match).</td>
+<td>Open a Virtual RaceDash on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own scenes, pages, actions and settings. No physical device is required for virtual operation. Choose Standard (15 buttons, 5 × 3) or XL (32 buttons, 8 × 4) in independent mode. Optional Full Screen Mode fits or fills the native display ratio; SimHub selects the closest available variant.</td>
 </tr>
 </table>
 
@@ -53,6 +53,7 @@ Enjoy the complete physical RaceDash experience for free, including the external
 | External add-ons (including Digital Clock and Calendar packages) | <img src="assets/check.svg" alt="Included" width="18"> | <img src="assets/check.svg" alt="Included" width="18"> |
 | Community-developed add-ons / SDK and API 2.0 | <img src="assets/check.svg" alt="Included" width="18"> | <img src="assets/check.svg" alt="Included" width="18"> |
 | Virtual RaceDash (synchronized or independent) | <img src="assets/dash.svg" alt="Not included" width="18"> | <img src="assets/check.svg" alt="Included" width="18"> |
+| Virtual RaceDash XL (independent, 32 buttons) | <img src="assets/dash.svg" alt="Not included" width="18"> | <img src="assets/check.svg" alt="Included" width="18"> |
 
 **RaceDash Pro is planned as a one-time purchase with a lifetime personal license. Unlimited personal installations are allowed; a fresh installation may require a new activation.**
 
@@ -71,10 +72,21 @@ RaceDash is designed to grow with its community. Import compatible `.rdplugin` p
 
 ## Getting started
 
+### Hardware compatibility roadmap
+
+| Device family | Status |
+| --- | --- |
+| FIFINE AmpliGame D6 | Verified physical baseline |
+| MiraBox / VSDinside | Planned — model-specific testing required |
+| AJAZZ | Planned — model-specific testing required |
+| ULANZI | Planned — model-specific testing required |
+
+Only the D6 currently has physical support. Future devices will be supported by protocol-specific drivers and capability profiles.
+
 **Requirements:** Windows with SimHub installed, and a FIFINE AmpliGame D6 for physical operation. Virtual RaceDash requires Pro and a device able to open SimHub Dash Studio.
 
-1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download [RaceDash-v1.0.0-beta5.zip](https://github.com/mmoraes80/racedash-plugin/releases/download/v1.0.0-beta5/RaceDash-v1.0.0-beta5.zip), or use the Updates tab if an earlier beta is installed.
-2. Completely exit SimHub and close the FIFINE companion software if it controls the device. If upgrading from a previous release, back up your settings and remove the previous plugin DLL, runtime folder and virtual dashboard template before installing the new baseline.
+1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download [RaceDash-v1.0.0-beta6.zip](https://github.com/mmoraes80/racedash-plugin/releases/download/v1.0.0-beta6/RaceDash-v1.0.0-beta6.zip), or use the Updates tab if an earlier beta is installed.
+2. Completely exit SimHub and close the FIFINE companion software if it controls the device. Only for a manual installation: back up your settings and follow the portable package instructions. For beta5 and later, prefer the signed in-plugin updater to retain your configuration.
 3. Extract the compiled portable ZIP into the SimHub installation folder, preserving the structure of the DLL and bundled folders.
 4. Start SimHub, open RaceDash and enable the device. Configure the buttons, add-ons and options.
 5. For Pro, open **Options → License Management**, create an activation request and import your issued license. Existing beta1 licenses remain valid; pre-beta licenses require reissuance.
