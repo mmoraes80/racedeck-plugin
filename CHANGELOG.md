@@ -1,3 +1,14 @@
+## 1.0.0-RC21 — Scenes, Media Controls and open add-on ecosystem
+
+- Add device-specific Scenes above pages and folders in RaceDeck Explorer. Preserve original RC20 layout and native IDs as the initial Default scene; new scenes use separate layout roots and native host IDs. The independent virtual device has a separate scene catalog; synchronized virtual shares the physical catalog.
+- Right-click a device to create scenes; right-click scenes to activate, configure, duplicate, set default or delete. Drag-reorder scenes. Active scene is marked with a white check; device radio selection has a white outline and selected dot. Delete inactive, non-default new scenes; the original legacy scene remains protected and deleted layouts are recoverable on disk.
+- Game-specific scene switching based on SimHub game identity. Switch once when entering a matching game, return to default when leaving it; manual switching remains possible. Add native Previous Scene, Next Scene, Go to Scene and Go to Default Scene buttons and per-device SimHub action mappings.
+- Add native Media Controls: Play/Pause, Stop, Previous Track, Next Track, Volume Up, Volume Down, Mute, Set Volume and Volume Level. Control the default system audio endpoint; use real OS session playback and mute status when available. Unknown playback state uses a neutral icon. Command dispatch and state polling are separate from the USB and dashboard loops.
+- Free and Pro both support all built-in and external add-ons and the SDK. Only Virtual RaceDeck requires Pro. Preserve existing licenses, activation workflow, signed release verification and API validation.
+- Align Export Log with update buttons (160 × 30). Add GitHub manifest, signature and release-tag verification timing to the diagnostic log. Retain update security checks and existing polling strategy.
+- Existing profile import/export targets the active scene; retain device preferences and other scene catalogs. Add new scene folders to the updater's protected configuration backup.
+- Integrated Add-on Store and additional independent virtual devices are deferred. Windows compilation and device testing are required.
+
 ## 1.0.0-RC20 — developer resources, device visibility and rollback
 
 - Rename Device Settings to Button Settings; existing page markers remain unchanged. Replace the device-root selection dot with radio controls for RaceDeck / Virtual RaceDeck.
