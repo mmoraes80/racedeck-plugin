@@ -1,8 +1,8 @@
-# RaceDeck SDK — Developer Documentation
+# RaceDash SDK — Developer Documentation
 
-[**Open the interactive SDK guide and Add-on builder**](https://mmoraes80.github.io/racedeck-plugin/sdk-documentation/)
+[**Open the interactive SDK guide and Add-on builder**](https://mmoraes80.github.io/racedash-plugin/sdk-documentation/)
 
-Create community Add-ons for RaceDeck using the declarative Add-on API 2.0. The SDK and importing compatible external Add-ons are free in RaceDeck RC21 and later. No RaceDeck source code or compilation is needed.
+Create community Add-ons for RaceDash using the declarative Add-on API 2.0. The SDK and importing compatible external Add-ons are free in RaceDash RC21 and later. No RaceDash source code or compilation is needed.
 
 ## Get started
 
@@ -16,4 +16,4 @@ The interactive guide includes a searchable navigation menu, worked examples, an
 
 ## Current API
 
-API 2 is a bounded, data-only display API for text, clock/date expressions, fields and layered display layouts. It does not execute third-party DLLs or scripts, access telemetry, perform arbitrary network or filesystem operations, or register custom press handlers. This documentation targets RaceDeck 1.0.0-RC21.
+API 2 is a bounded, data-only display API for text, clock/date expressions, fields and layered display layouts. It does not execute third-party DLLs or scripts, access telemetry, perform arbitrary network or filesystem operations, or register custom press handlers. This documentation targets RaceDash 1.0.0-RC23.

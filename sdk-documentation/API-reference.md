@@ -1,6 +1,6 @@
-# RaceDeck Add-on API 2.0 — declarative display add-ons (experimental)
+# RaceDash Add-on API 2.0 — declarative display add-ons (experimental)
 
-**API 2 was introduced in RaceDeck 0.9.125. This guide targets RaceDeck 1.0.0-RC21; importing compatible third-party add-ons is free in both editions.** The built-in IDs `scene-navigation` and `media-controls` are additionally reserved in RC21. An API 2 package is a ZIP named `.rdplugin`
+**API 2 was introduced in RaceDash 0.9.125. This guide targets RaceDash 1.0.0-RC23; importing compatible third-party add-ons is free in both editions.** The built-in IDs `scene-navigation` and `media-controls` are additionally reserved in RC21. An API 2 package is a ZIP named `.rdplugin`
 with exactly one root `manifest.json` (maximum 65,536 bytes, no other entries).
 Use the Add-ons tab to import it and restart SimHub. Replacement is keyed by
 the stable manifest `Id`, not filename or version. Keep action and field IDs
@@ -27,7 +27,7 @@ Each action declares `Id`, `Name`, `Fields` (0–32), `Background` (color
 expression), `Layers` (1–8 text layers), and optional `AvoidOverlap` (boolean).
 The host owns button registration, rendering, persistence, the fixed
 640x700 customization window, preview and Save/Cancel controls. A
-third-party add-on never needs to name a RaceDeck implementation class.
+third-party add-on never needs to name a RaceDash implementation class.
 The six original native Digital Clock assignments are mapped for compatibility;
 new API 2 actions use the generic host-owned extension namespace. Do not construct internal assignment identifiers yourself.
 
@@ -47,7 +47,7 @@ unnecessarily discard settings.
 | text | String | MaxLength (1–128, default 64) |
 | choice | String | Options, nonempty distinct array, maximum 32 |
 | font | String | System font dropdown |
-| color | #RRGGBB string | Shared RaceDeck color picker |
+| color | #RRGGBB string | Shared RaceDash color picker |
 
 ### Layers and expressions
 
@@ -93,7 +93,7 @@ The example package is included for testing a new third-party ID.
 To build your own package, edit a copy of the example, give it your own
 unique Id and version, then package it with the provided
 `examples/pack_addon.py` (or any ZIP utility that puts manifest.json at
-the root). No RaceDeck compilation is needed for add-on changes
+the root). No RaceDash compilation is needed for add-on changes
 within this contract. A package import still requires a SimHub restart.
 
 Digital Clock v1.2.0 is implemented in its API 2 manifest: the six legacy
@@ -109,16 +109,16 @@ press-driven actions are deliberately not implemented in this milestone.
 
 ---
 
-# RaceDeck Add-on API 1 (experimental)
+# RaceDash Add-on API 1 (experimental)
 Data-only ZIP with extension .rdplugin, exactly one root manifest.json. Fields: Id, Name, Version, Api (1), Actions (array of Id, Name, Format). Format is a .NET DateTime format, invariant culture. Action IDs must remain stable. Import/delete/update in Add-ons tab; restart SimHub to apply. Existing assignments remain and show Missing add-on if removed. No DLL execution, arbitrary actions, combined styles or hot reload in this release. Built-in clock and RGB remain in core. Test import, restart, drag action, configure, delete, restart, reimport, restart. Only use trusted packages.
 
 Optional Icon: "calendar" or "clock". Omit for legacy default (calendar-test uses calendar, others clock). Icons are native theme-bound glyphs; no external image or executable entries. Existing IDs, storage paths and .rdplugin extension are unchanged.
 
-### Digital Clock (RaceDeck 0.9.95+)
+### Digital Clock (RaceDash 0.9.95+)
 The reserved `digital-clock` manifest ID registers the six native clock actions: hours, minutes, seconds, ampm, hoursminutes, hoursminutesseconds. These map to the existing Clock HH/MM/SS/AM/PM/HH:MM/HH:MM:SS assignment IDs. The native renderer honors existing appearance and time-format settings. Removal retains assignments and displays Missing add-on until reinstalled. No executable add-on code is loaded.
 
-### Home Assistant (RaceDeck 0.9.108+)
-The additional reserved manifest ID home-assistant registers exactly Control Entity (control) and Entity State (state), with icon home-assistant. No Format is needed for these two native actions. Other add-ons retain the existing DateTime-format contract. The package contains only manifest.json; the connector is built into RaceDeck, not arbitrary executable add-on code. A connection is configured independently of profiles. See Home-Assistant-Setup.md for configuration, service support and security details.
+### Home Assistant (RaceDash 0.9.108+)
+The additional reserved manifest ID home-assistant registers exactly Control Entity (control) and Entity State (state), with icon home-assistant. No Format is needed for these two native actions. Other add-ons retain the existing DateTime-format contract. The package contains only manifest.json; the connector is built into RaceDash, not arbitrary executable add-on code. A connection is configured independently of profiles. See Home-Assistant-Setup.md for configuration, service support and security details.
 
-### Optional editor category (RaceDeck 0.9.140)
+### Optional editor category (RaceDash 0.9.140)
 An API 2 field may optionally include `"Section": "General"`, `"Section": "Appearance"`, or `"Section": "Alignment"`. This is editor presentation metadata only. Unknown or omitted values fall back to the existing kind, label and field ID; unknown fields go in General. No changes to expression evaluation, rendering, IDs, value types, or the installed manifest are required. Earlier hosts ignore this optional property.
