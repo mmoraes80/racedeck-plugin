@@ -1,6 +1,6 @@
 # RaceDash Add-on API 2.0 — declarative display add-ons (experimental)
 
-**API 2 was introduced in RaceDash 0.9.125. This guide targets RaceDash 1.0.0-beta1; importing compatible third-party add-ons is free in both editions.** The built-in IDs `scene-navigation` and `media-controls` are additionally reserved in RC21. An API 2 package is a ZIP named `.rdplugin`
+**API 2 was introduced in RaceDash 0.9.125. This guide targets RaceDash 1.0.0-beta2; importing compatible third-party add-ons is free in both editions.** The built-in IDs `scene-navigation` and `media-controls` are additionally reserved in RC21. An API 2 package is a ZIP named `.rdplugin`
 with exactly one root `manifest.json` (maximum 65,536 bytes, no other entries).
 Use the Add-ons tab to import it and restart SimHub. Replacement is keyed by
 the stable manifest `Id`, not filename or version. Keep action and field IDs
@@ -19,6 +19,10 @@ continue to load through their existing paths.
 | Id | Stable unique identifier: 1–64 ASCII letters, numbers, hyphens or underscores. |
 | Name | Display name, 1–80 characters. |
 | Version | Numeric .NET version, e.g. 1.2.0. |
+| Author | Required for new add-ons; display name, 1–80 characters. |
+| Repository | Required public GitHub owner/repo or HTTPS GitHub repository URL. |
+| UpdateSchema | 1 for new add-ons. |
+| UpdateBranch | Optional branch, default main. |
 | Api | 2 |
 | Icon | Optional clock or calendar. |
 | Actions | 1–32 uniquely identified display actions. |
@@ -88,7 +92,7 @@ page cache and live button source.
 ## Authoring and testing
 
 See `examples/IndependentAddOn.manifest.json` and
-`examples/DigitalClock-v1.2.0.manifest.json` for complete examples.
+`examples/DigitalClock-v1.2.3.manifest.json` for complete examples.
 The example package is included for testing a new third-party ID.
 To build your own package, edit a copy of the example, give it your own
 unique Id and version, then package it with the provided
@@ -122,3 +126,20 @@ The additional reserved manifest ID home-assistant registers exactly Control Ent
 
 ### Optional editor category (RaceDash 0.9.140)
 An API 2 field may optionally include `"Section": "General"`, `"Section": "Appearance"`, or `"Section": "Alignment"`. This is editor presentation metadata only. Unknown or omitted values fall back to the existing kind, label and field ID; unknown fields go in General. No changes to expression evaluation, rendering, IDs, value types, or the installed manifest are required. Earlier hosts ignore this optional property.
+
+
+## Publish updates from your own repository
+
+New add-ons must provide `Name`, `Version`, `Author`, `Repository`, and `UpdateSchema: 1` in addition to the API/action fields. `UpdateBranch` is optional (default `main`). The repository must be a public GitHub repository; existing older manifests without update metadata still import, but do not receive automatic update offers.
+
+1. Keep the add-on ID, action IDs and existing field IDs unchanged. Increment the numeric version when publishing a new release.
+2. Export the package and matching `release.json` from the browser builder, or run:
+
+   ```bash
+   python pack_addon.py manifest.json MyAddOn-v1.0.1.rdplugin --feed release.json
+   ```
+
+3. Commit both files together to `add-ons/<Id>/` in the declared public GitHub repository and branch. For example, `add-ons/my-addon/release.json` and `add-ons/my-addon/MyAddOn-v1.0.1.rdplugin`. The feed includes schema, ID, version, exact package filename and the SHA-256 of the package bytes. Do not edit or repackage the file after generating the feed.
+4. Import the first package into RaceDash and restart SimHub. When a newer release appears, RaceDash displays its available version and changes **GitHub Repository** to **Update**. Clicking Update downloads the package from the same GitHub commit, verifies SHA-256 and validates its manifest before replacing the installed file. Restart SimHub to apply it.
+
+The author controls the repository and feed. SHA-256 verifies the downloaded bytes against that feed; it is not a signature or an endorsement by RaceDash. Only install and update add-ons from repositories you trust. No executable code is accepted.
