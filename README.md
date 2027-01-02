@@ -90,4 +90,4 @@ Share your layouts, suggest features, get help and connect with other RaceDeck u
 
 ---
 
-<p align="center">RaceDeck Plugin<br>Independent, unofficial integration. Not affiliated with FIFINE or SimHub.</p>
+<p align="center">RaceDeck Plugin @ 2027<br>Independent, unofficial integration. Not affiliated with FIFINE or SimHub.</p>
