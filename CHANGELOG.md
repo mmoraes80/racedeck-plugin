@@ -1,3 +1,12 @@
+## 1.0.0-beta2 — add-on management and updates
+
+- Move version and Free/Pro badge beside the brand, aligned to the bottom with 30 DIP spacing.
+- Align installed version, author and available version columns across alphabetically sorted Built-in and Community Add-ons.
+- Keep Delete and Configure; community add-ons with update metadata show GitHub Repository or Update when a newer verified release is available.
+- New SDK packages include creator and public repository metadata. Legacy manifests remain compatible.
+- Check update metadata off the UI thread; validate package identity, API, action IDs and SHA-256 before applying a data-only update; restart SimHub through the existing guarded restart workflow.
+- Retain the signed beta1 update protocol, license and user settings.
+
 ## 1.0.0-beta1 — new RaceDash baseline
 
 - Complete rename of active package, plugin DLL, helper assemblies, user paths, resources, virtual dashboard, internal identifiers and action names. One-time manual installation is required; the new signed portable manifest uses schema 3. Previous releases cannot install this beta via their updater.
