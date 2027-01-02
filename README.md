@@ -90,4 +90,4 @@ Share your layouts, suggest features, get help and connect with other RaceDash u
 
 ---
 
-<p align="center">RaceDash · MM SimRacing<br>Independent, unofficial integration. Not affiliated with FIFINE or SimHub.</p>
+<p align="center">RaceDash Plugin @ 2027<br>Independent, unofficial integration. Not affiliated with FIFINE or SimHub.</p>
