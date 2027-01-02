@@ -168,3 +168,7 @@ New add-ons must provide `Name`, `Version`, `Author`, `Repository`, and `UpdateS
 4. Import the first package into RaceDash and restart SimHub. When a newer release appears, RaceDash displays its available version and changes **GitHub Repository** to **Update**. Clicking Update downloads the package from the same GitHub commit, verifies SHA-256 and validates its manifest before replacing the installed file. Restart SimHub to apply it.
 
 The author controls the repository and feed. SHA-256 verifies the downloaded bytes against that feed; it is not a signature or an endorsement by RaceDash. Only install and update add-ons from repositories you trust. No executable code is accepted.
+
+### Host-owned native connectors (beta5)
+
+The Discord package uses a reserved host connector ID `discord-control`, `Api: 1`, `Connector: "Discord"`, and fixed audited action IDs. It is not a public arbitrary-code or network-access SDK feature. Other community add-ons must continue using the documented declarative APIs and standard update metadata.

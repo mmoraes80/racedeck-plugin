@@ -1,3 +1,12 @@
+## 1.0.0-beta5 — Discord connector and add-on restart diagnostics
+
+- Added an optional, free Discord desktop RPC connector. Import the matching Discord community package (beta5 or later). OAuth authorization is required; direct voice commands require Discord-approved access or tester permission.
+- Voice mute/deafen, voice mode, join/switch/leave voice, open text channels, input/output volume and device selection, per-user volume/mute, current channel, connection and participant count. Button faces follow Discord's returned state; no hotkey-only simulation or bot account.
+- Discord v1.0.0 and v1.0.1 packages and SHA-256 update feed included in the GitHub publish allowlist. v1.0.1 adds Voice User Count, Connection Status and Noise Suppression.
+- Add-on restart helper now uses the same shell-based launch route as the core updater to avoid inheriting SimHub's socket handles. Existing quiet-period and single-instance verification are retained.
+- Export Log includes bounded recent SimHub native logs (up to four), with common credentials, GUIDs and IPv4 addresses redacted. Review before sharing.
+- Actual Discord authorization, voice control and Windows restart behavior require live testing. Camera, screen share, soundboard, notification controls, and hold-to-talk/mute are not claimed by this build.
+
 ## 1.0.0-beta4 — independent text padding for declarative add-ons
 
 - Add optional left, right, top and bottom padding expressions to API 2 actions, defaulting to the existing 5 logical pixels on each side. All alignment, auto-fit, overlap checking, previews and live faces use the same content rectangle; legacy manifests retain the original rendering.
