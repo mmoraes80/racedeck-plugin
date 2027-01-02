@@ -1,3 +1,11 @@
+## 1.0.0-beta3 — action testing, virtual full screen and publisher automation
+
+- Add Run Action as a separate context-menu group for assigned executable RaceDash actions, using the existing device dispatch path and verifying scene, page and saved assignment before execution.
+- Move Check for Updates to the Software Updates heading; retain aligned Update RaceDash and Rollback to Stable.
+- Developer utility: build, verify, sign, and publish a release through authenticated GitHub CLI, then commit signed metadata and allowlisted public content only after the uploaded ZIP is verified. Confirm before publication; never overwrite an existing asset or force-push.
+- Virtual RaceDash (both modes): optional Full Screen Mode using native SimHub display-ratio variants, shared geometry bindings for the shell and all 15 touch regions, and a short touch lockout while the layout changes. Default maintains the original aspect ratio. SimHub selects the closest available ratio; unusual displays may retain margins. Embedded variants preserve beta2 portable-package compatibility.
+- Restart helpers wait for ten seconds with no SimHub host, then monitor the launched PID for 20 seconds and report duplicate instances; never retry a failed automatic launch. Preserve the beta2 add-on update system, license and layout storage and physical FIFINE device.
+
 ## 1.0.0-beta2 — add-on management and updates
 
 - Move version and Free/Pro badge beside the brand, aligned to the bottom with 30 DIP spacing.

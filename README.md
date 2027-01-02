@@ -14,7 +14,7 @@
   <a href="https://github.com/mmoraes80/racedash-plugin/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
-> **RaceDash 1.0.0-beta2 — beta release.** Update directly from beta1 using the signed RaceDash updater. Older pre-beta installations require a one-time manual migration. Features may change before the first stable release.
+> **RaceDash 1.0.0-beta3 — beta release.** Update directly from beta2 using the signed RaceDash updater. Older pre-beta installations require a one-time manual migration. Features may change before the first stable release.
 
 ## One RaceDash. Two ways to use it.
 
@@ -25,7 +25,7 @@
 </tr>
 <tr>
 <td align="center"><img src="assets/virtual-racedash.png" width="150" alt="Virtual RaceDash logo"><br><strong>Virtual RaceDash</strong><br><img src="assets/pro.svg" alt="PRO" width="48"></td>
-<td>Open a Virtual RaceDash on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own scenes, pages, actions and settings. No physical device is required for virtual operation.</td>
+<td>Open a Virtual RaceDash on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own scenes, pages, actions and settings. No physical device is required for virtual operation. Optional Full Screen Mode adapts the layout to supported display ratios (SimHub selects the closest match).</td>
 </tr>
 </table>
 
@@ -34,7 +34,7 @@
 - **SimHub integration** — Map buttons in SimHub's Devices and use SimHub actions and telemetry-driven graphics on your LCD keys.
 - **RaceDash Explorer** — Organize independent scenes, pages and nested folders, reorder them with drag and drop, set a home page and manage layouts from one place.
 - **Scenes** — Switch between complete layouts, assign scenes to SimHub-detected games, or navigate them manually with native scene actions. Duplicate and transfer pages between scenes and independent devices. Synchronized Virtual RaceDash mirrors the physical layout; independent Virtual RaceDash has its own scenes.
-- **Personalization** — Customize button pictures, titles, fonts, outlines and alignment in a consistent action editor with live preview.
+- **Personalization** — Customize button pictures, titles, fonts, outlines and alignment in a consistent action editor with live preview. Right-click an assigned executable RaceDash action and choose Run Action to test it from Button Settings.
 - **RGB ring and power management** — Choose colors, brightness and effects, follow the SimHub theme, and configure sleep and screen-off behavior.
 - **Built-in Toolbox** — Open apps, files and URLs, send hotkeys or text, chain actions, and control Home Assistant.
 - **Media Controls** — Play/pause, stop and skip tracks, adjust or mute Windows system volume and show its live level. Playback state is reflected on compatible Windows media sessions.
@@ -73,7 +73,7 @@ RaceDash is designed to grow with its community. Import compatible `.rdplugin` p
 
 **Requirements:** Windows with SimHub installed, and a FIFINE AmpliGame D6 for physical operation. Virtual RaceDash requires Pro and a device able to open SimHub Dash Studio.
 
-1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download [RaceDash-v1.0.0-beta2.zip](https://github.com/mmoraes80/racedash-plugin/releases/download/v1.0.0-beta2/RaceDash-v1.0.0-beta2.zip), or use the Updates tab if beta1 is installed.
+1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download [RaceDash-v1.0.0-beta3.zip](https://github.com/mmoraes80/racedash-plugin/releases/download/v1.0.0-beta3/RaceDash-v1.0.0-beta3.zip), or use the Updates tab if beta1 or beta2 is installed.
 2. Completely exit SimHub and close the FIFINE companion software if it controls the device. If upgrading from a previous release, back up your settings and remove the previous plugin DLL, runtime folder and virtual dashboard template before installing the new baseline.
 3. Extract the compiled portable ZIP into the SimHub installation folder, preserving the structure of the DLL and bundled folders.
 4. Start SimHub, open RaceDash and enable the device. Configure the buttons, add-ons and options.
