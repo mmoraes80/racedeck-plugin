@@ -44,7 +44,7 @@
 
 Enjoy the complete physical RaceDeck experience for free, including the external add-on ecosystem and developer SDK. RaceDeck Pro unlocks Virtual RaceDeck, effectively adding another device.
 
-| Feature | Free | Pro |
+| Feature | FREE | PRO |
 | :--- | :---: | :---: |
 | FIFINE AmpliGame D6 Stream Controller Deck / SimHub integration | ✓ | ✓ |
 | Live telemetry, scenes, pages and folders | ✓ | ✓ |
