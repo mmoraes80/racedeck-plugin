@@ -1,3 +1,15 @@
+## 1.0.0-beta1 — new RaceDash baseline
+
+- Complete rename of active package, plugin DLL, helper assemblies, user paths, resources, virtual dashboard, internal identifiers and action names. One-time manual installation is required; the new signed portable manifest uses schema 3. Previous releases cannot install this beta via their updater.
+- Start a fresh RaceDash activation with the existing creator signing key. The product and protected installation identity are now RaceDash-specific. Back up previous license and configuration data; saved control bindings using changed action names must be reassigned.
+- Add-on and software update restarts share a process-wide operation gate and a named helper mutex. One normal SimHub Exit request; wait for the original process to finish and for a five-second quiet interval; check for an existing host immediately before direct launch. Never kill a SimHub process. Add restart PID and timing diagnostics to Export Log.
+- Display Digital Clock and Digital Calendar by short names in the Add-ons toolbox and management panel, without modifying manifest IDs or action IDs.
+- Restore a complete slanted outline in the sidebar icon. Virtual dashboard bindings and asset names use the same new branding.
+- Free and Pro retain the same feature split: add-ons and SDK are free; only Virtual RaceDash requires Pro. Hardware transport and telemetry rendering are unchanged.
+- Windows restart coordination tests are part of the publisher build. Actual SimHub restart and hardware behavior must be tested before a stable release.
+
+The following entries are historical development milestones, retained for reference. The public product name is standardized throughout the history.
+
 ## 1.0.0-RC23 — RaceDash rebrand and migration
 
 - RaceDash replaces the previous public name across the plugin, explorer, license UI, default wallpaper, Virtual RaceDash metadata and repository links. The RD badge and controller icon remain recognizable. GitHub repository is now `mmoraes80/racedash-plugin`.
@@ -10,30 +22,30 @@
 
 ## 1.0.0-RC22 — Explorer refinement, page transfers and branding
 
-- RaceDeck Explorer automatically sizes to visible labels with available viewport limits. Theme-accent device headers; lighter gray scenes; dark gray pages/folders; only outer device groups have a thin neutral border. Leaf pages show a white page icon; parent pages/folders have a branching plus/minus icon. Device radio, Home marker, selected state and drag handles retained.
+- RaceDash Explorer automatically sizes to visible labels with available viewport limits. Theme-accent device headers; lighter gray scenes; dark gray pages/folders; only outer device groups have a thin neutral border. Leaf pages show a white page icon; parent pages/folders have a branching plus/minus icon. Device radio, Home marker, selected state and drag handles retained.
 - Add-ons use matching neutral outlined categories, theme-colored headers without redundant arrows, and borderless action rows. Click the header to expand/collapse. Preserve icon and text alignment, sizes and drag grips.
-- Duplicate Page, Move to Scene and Copy to Scene from Explorer and page indicator context menus; drag page grips to reorder or transfer, Ctrl-drag to copy. Independent physical/virtual scenes can exchange pages. Save native button JSON, RaceDeck assignments, nested folders and appearance; assign unique destination page IDs and remap self-links. Moves retain recovery data and never remove an active Home page. Destination-dependent links and separate SimHub mappings may need review.
+- Duplicate Page, Move to Scene and Copy to Scene from Explorer and page indicator context menus; drag page grips to reorder or transfer, Ctrl-drag to copy. Independent physical/virtual scenes can exchange pages. Save native button JSON, RaceDash assignments, nested folders and appearance; assign unique destination page IDs and remap self-links. Moves retain recovery data and never remove an active Home page. Destination-dependent links and separate SimHub mappings may need review.
 - Use a crossed speaker for Mute, state-aware button icon, a dial and target percentage for Set Volume, and a speaker with current volume percentage for Volume Level.
-- Theme-aware RaceDeck wordmark with “Your race. Your controls.”, aligned tagline and adjusted icon size. Exact FIFINE AmpliGame D6 Stream Controller Deck subtitle and description. Companion GitHub and SDK branding assets updated.
+- Theme-aware RaceDash wordmark with “Your race. Your controls.”, aligned tagline and adjusted icon size. Exact FIFINE AmpliGame D6 Stream Controller Deck subtitle and description. Companion GitHub and SDK branding assets updated.
 - Resolve the configured GitHub branch to one immutable commit before retrieving both signed metadata files. Retain signature, release-tag, asset digest and package verification. New commit timing diagnostics and parser/URI checks; GitHub propagation and rate restrictions can still delay discovery.
 - Creator licensing, publisher identity, Free Add-ons/SDK policy, and existing transport unchanged. Windows compilation and live device acceptance testing required.
 
 ## 1.0.0-RC21 — Scenes, Media Controls and open add-on ecosystem
 
-- Add device-specific Scenes above pages and folders in RaceDeck Explorer. Preserve original RC20 layout and native IDs as the initial Default scene; new scenes use separate layout roots and native host IDs. The independent virtual device has a separate scene catalog; synchronized virtual shares the physical catalog.
+- Add device-specific Scenes above pages and folders in RaceDash Explorer. Preserve original RC20 layout and native IDs as the initial Default scene; new scenes use separate layout roots and native host IDs. The independent virtual device has a separate scene catalog; synchronized virtual shares the physical catalog.
 - Right-click a device to create scenes; right-click scenes to activate, configure, duplicate, set default or delete. Drag-reorder scenes. Active scene is marked with a white check; device radio selection has a white outline and selected dot. Delete inactive, non-default new scenes; the original legacy scene remains protected and deleted layouts are recoverable on disk.
 - Game-specific scene switching based on SimHub game identity. Switch once when entering a matching game, return to default when leaving it; manual switching remains possible. Add native Previous Scene, Next Scene, Go to Scene and Go to Default Scene buttons and per-device SimHub action mappings.
 - Add native Media Controls: Play/Pause, Stop, Previous Track, Next Track, Volume Up, Volume Down, Mute, Set Volume and Volume Level. Control the default system audio endpoint; use real OS session playback and mute status when available. Unknown playback state uses a neutral icon. Command dispatch and state polling are separate from the USB and dashboard loops.
-- Free and Pro both support all built-in and external add-ons and the SDK. Only Virtual RaceDeck requires Pro. Preserve existing licenses, activation workflow, signed release verification and API validation.
+- Free and Pro both support all built-in and external add-ons and the SDK. Only Virtual RaceDash requires Pro. Preserve existing licenses, activation workflow, signed release verification and API validation.
 - Align Export Log with update buttons (160 × 30). Add GitHub manifest, signature and release-tag verification timing to the diagnostic log. Retain update security checks and existing polling strategy.
 - Existing profile import/export targets the active scene; retain device preferences and other scene catalogs. Add new scene folders to the updater's protected configuration backup.
 - Integrated Add-on Store and additional independent virtual devices are deferred. Windows compilation and device testing are required.
 
 ## 1.0.0-RC20 — developer resources, device visibility and rollback
 
-- Rename Device Settings to Button Settings; existing page markers remain unchanged. Replace the device-root selection dot with radio controls for RaceDeck / Virtual RaceDeck.
+- Rename Device Settings to Button Settings; existing page markers remain unchanged. Replace the device-root selection dot with radio controls for RaceDash / Virtual RaceDash.
 - Add GitHub Repository next to Join the Discord and SDK Documentation under General. Replace local Add-on Folder with Browse Add-ons (GitHub); Import Add-on remains Pro-gated. No integrated store yet (planned for RC21).
-- Filter the native SimHub Devices collection view when Virtual RaceDeck is disabled or synchronized alongside the physical deck. Retain its registered instance, identity, configuration, custom name/picture and mappings. Restore its display for Independent or synchronized virtual-only mode. Verify the native filter and empty state in SimHub; no device deletion.
+- Filter the native SimHub Devices collection view when Virtual RaceDash is disabled or synchronized alongside the physical deck. Retain its registered instance, identity, configuration, custom name/picture and mappings. Restore its display for Independent or synchronized virtual-only mode. Verify the native filter and empty state in SimHub; no device deletion.
 - Extend version matching and publisher validation to alpha#, beta#, RC# and unsuffixed stable. Preserve one shared channel and strict numerical/stage upgrade ordering. Same signed latest-release schema for RC19 compatibility.
 - Add Latest Stable Version and Rollback to Stable. Read an independent signed stable pointer, reject non-stable targets and unpublished/prerelease assets, revalidate at installation, retain protected profiles and license, create local configuration and binary backups, and suppress the declined development release until a newer version is published.
 - Stable publisher builds additionally emit stable.json/stable.sig. Never overwrite these during pre-release publication. No stable release exists yet; rollback is disabled until an older official stable release is available.
@@ -41,34 +53,34 @@
 
 ## 1.0.0-RC19 — physical enable/disable, virtual-only and add-on picker
 
-- Add the FIFINE AmpliGame D6 card at the top of RaceDeck Options. Turn off physical USB and suspend its related settings, input and transport without deleting configuration or automatically re-enabling hardware when virtual mode changes.
-- Hide the disabled physical Explorer branch. When only synchronized Virtual RaceDeck is enabled, expose the shared physical layout as Virtual RaceDeck and keep the original IDs and data. Independent mode continues to use its own layout and controls. Register the virtual native device when it is the sole active presentation; preserve existing native device entries.
-- Match the active Explorer device dot to the page-indicator dot size. Use a larger current RaceDeck brand mark for the virtual native Devices thumbnail while retaining SimHub's custom-picture precedence.
+- Add the FIFINE AmpliGame D6 card at the top of RaceDash Options. Turn off physical USB and suspend its related settings, input and transport without deleting configuration or automatically re-enabling hardware when virtual mode changes.
+- Hide the disabled physical Explorer branch. When only synchronized Virtual RaceDash is enabled, expose the shared physical layout as Virtual RaceDash and keep the original IDs and data. Independent mode continues to use its own layout and controls. Register the virtual native device when it is the sole active presentation; preserve existing native device entries.
+- Match the active Explorer device dot to the page-indicator dot size. Use a larger current RaceDash brand mark for the virtual native Devices thumbnail while retaining SimHub's custom-picture precedence.
 - Improve the add-on picker with *.rdplugin and *.rdplugin.zip and an All files option; the manifest-only package parser, API and license authorization are unchanged.
 - Preserve physical live transport batching, virtual compositor cadence, licensing formats and signing keys. No automated email or purchasing workflow is included. Windows compilation/runtime testing required.
 
-## 1.0.0-RC18 — Virtual RaceDeck device icon
+## 1.0.0-RC18 — Virtual RaceDash device icon
 
-- Give Virtual RaceDeck a dedicated monitor icon in SimHub's native Devices tab and add-device selector. Reuse the Explorer monitor geometry with a contrast outline and embed the asset in the plugin DLL. Keep native custom device picture support.
+- Give Virtual RaceDash a dedicated monitor icon in SimHub's native Devices tab and add-device selector. Reuse the Explorer monitor geometry with a contrast outline and embed the asset in the plugin DLL. Keep native custom device picture support.
 - No changes to the physical device, device IDs, independent/synchronized behavior, configuration data, licensing, telemetry refresh or portable payload layout.
 - Windows compilation and native Devices-tab visual testing are required.
 
 ## 1.0.0-RC17 — dedicated Options and isolated device configuration
 
-- Rename Physical RaceDeck to RaceDeck in Explorer and add space between the device glyph and label. Show Virtual RaceDeck only if enabled in Independent mode; synchronized mode uses the existing RaceDeck tree without a duplicate branch.
-- Add an equally sized Options main tab between Add-ons and Updates. Fixed vertical navigation contains RaceDeck, Virtual RaceDeck, General and License Management. Reuse the existing action-editor card styling, aligned rows and theme accent, with a scrolling content pane. No collapsible Options expander.
+- Rename Physical RaceDash to RaceDash in Explorer and add space between the device glyph and label. Show Virtual RaceDash only if enabled in Independent mode; synchronized mode uses the existing RaceDash tree without a duplicate branch.
+- Add an equally sized Options main tab between Add-ons and Updates. Fixed vertical navigation contains RaceDash, Virtual RaceDash, General and License Management. Reuse the existing action-editor card styling, aligned rows and theme accent, with a scrolling content pane. No collapsible Options expander.
 - Physical and independent virtual RGB, power, sleep, startup wallpaper and profile controls act on their own context. The virtual category shows availability and mode controls only when appropriate; extra device settings appear only in enabled Independent mode. Shared badges and startup warning use the physical/root preference; Discord remains in General, licensing has its own section. Existing profiles and license data are unchanged.
 - Preserve the FIFINE import preview: temporarily show the target device illustration and profile controls in Device Settings, block switching targets during preview, and return to the originating Options category after Apply or Cancel.
 - Use the existing native SimHub button editor with one permanently scoped host snapshot per device. Stop the stock global host-list refresh on the scoped control; retain native Edit and Identify functions, separate navigation bindings and page-specific hosts. Scope checks use both the context's own host array and its distinct host-ID prefix; no Explorer selection is read by these editors.
-- Register the Virtual RaceDeck native device when Independent is enabled and the descriptor is available, using SimHub's normal device creation operation with duplicate checks and selection preservation. Do not navigate to Devices or remove an existing device when disabled. Log compatibility failures and permit manual device addition if necessary. Incompatible editor contracts fail closed.
+- Register the Virtual RaceDash native device when Independent is enabled and the descriptor is available, using SimHub's normal device creation operation with duplicate checks and selection preservation. Do not navigate to Devices or remove an existing device when disabled. Log compatibility failures and permit manual device addition if necessary. Incompatible editor contracts fail closed.
 - Preserve the RC16 USB transport, virtual compositor / 25 ms dashboard timing, original artwork, RD2 license verification, publisher identity and portable file allowlist. Optional RC18 version-only update test package. Compilation and live Windows/SimHub validation remain required.
 
-## 1.0.0-RC16 — parallel Virtual RaceDeck, device Explorer and virtual refresh
+## 1.0.0-RC16 — parallel Virtual RaceDash, device Explorer and virtual refresh
 
-- Virtual RaceDeck Pro supports Synchronized mode (the existing shared device layout) or Independent mode (its own 15-button native host, pages/folders, profiles, RGB, wallpaper, sleep and navigation state). Separate SimHub host IDs and a separate device descriptor make Virtual RaceDeck available in Devices; its actual native editor grouping must be verified on Windows.
-- RaceDeck Explorer shows Physical RaceDeck as a top-level branch. Enabling Virtual RaceDeck automatically adds its branch. In Synchronized mode its pages mirror the physical branch; in Independent mode they come from the virtual profile. Click either branch or a page/folder to select its editing context without stopping the other device. Preserve per-device page order, nested folders, Home markers, search, and expand/collapse.
+- Virtual RaceDash Pro supports Synchronized mode (the existing shared device layout) or Independent mode (its own 15-button native host, pages/folders, profiles, RGB, wallpaper, sleep and navigation state). Separate SimHub host IDs and a separate device descriptor make Virtual RaceDash available in Devices; its actual native editor grouping must be verified on Windows.
+- RaceDash Explorer shows Physical RaceDash as a top-level branch. Enabling Virtual RaceDash automatically adds its branch. In Synchronized mode its pages mirror the physical branch; in Independent mode they come from the virtual profile. Click either branch or a page/folder to select its editing context without stopping the other device. Preserve per-device page order, nested folders, Home markers, search, and expand/collapse.
 - Virtual rendering targets a 25 ms cadence (up to 40 frames per second) instead of 40 ms. Dash Studio image and touch binding minimum refresh intervals are also 25 ms. Honor the live coalescing deadline, reuse identical decoded faces and publish all 15 buttons plus ring in one complete image. The existing illustration, aspect ratio, touch positions and physical USB loop remain unchanged.
-- Add RaceDeck Community and Join the Discord immediately above License Management, accessible to both editions. Preserve RD2 license activation and publisher keys, add-on catalog and update workflow; existing physical data remains in NativeBridge, independent data in VirtualBridge.
+- Add RaceDash Community and Join the Discord immediately above License Management, accessible to both editions. Preserve RD2 license activation and publisher keys, add-on catalog and update workflow; existing physical data remains in NativeBridge, independent data in VirtualBridge.
 - Include an optional RC17 version-only test package, with source validation and a dedicated RC16 test checklist. Windows compilation, actual device registration, simultaneous input and live Dash Studio performance remain to be tested.
 
 ## 1.0.0-RC15 — controlled update test
@@ -79,7 +91,7 @@
 
 - Add RD2 creator-signed RSA-3072/SHA-256 licensing. Create Request exports the registered email and public installation fingerprint; the private License Manager v1.3 issues an installation-bound Lifetime or Demo license. Ordinary updates retain the protected licensing files. A fresh user-data installation needs a new request; verified lifetime purchasers may receive unlimited personal activations. Preserve the original creator key. RD1 test licenses require reissue, with profiles, preferences and installed add-ons preserved.
 - Demo licenses use a signed final-valid UTC date, fresh HTTPS UTC verification at startup/import/resume plus a ten-minute background refresh, monotonic elapsed time, and automatic suspension when expired or online verification fails. A successful fresh check restores unexpired demo access. Lifetime license activation and use require no online check. License Management shows current edition/status and demo expiration immediately. Remove License is removed; lifetime activation is one-way, demo licenses may be replaced.
-- Restore automatic SimHub theme coloring for the existing RaceDeck logo via separate foreground and accent opacity masks. Trim the visible logo bounds to match the version/description's left alignment without a fixed background or design change. Sidebar illustration remains unchanged.
+- Restore automatic SimHub theme coloring for the existing RaceDash logo via separate foreground and accent opacity masks. Trim the visible logo bounds to match the version/description's left alignment without a fixed background or design change. Sidebar illustration remains unchanged.
 - Verify signed metadata and the exact published GitHub release tag and portable ZIP asset before offering an update. Draft or missing releases, missing assets, and unavailable signed metadata clear the available version and banner. Temporary network or GitHub API restrictions remain retryable errors.
 - Check for Updates stays enabled during metadata requests; repeat clicks queue at most one follow-up. While installation is prepared, checks remain disabled. Defer and coalesce UI rendering, retaining the 30-second watchdog and rejecting late results.
 - Retain RC12 startup/view notifications, version-specific Skip, signed ZIP/hash verification, rollback and SimHub restart workflow. Add RC15 as an optional version-only test target.
@@ -91,7 +103,7 @@
 
 ## 1.0.0-RC12 — automatic update activation on startup and return
 
-- Check for signed GitHub metadata when the actual RaceDeck control is loaded, shown or revisited from another SimHub section; no last-check cooldown on navigation. Coalesce overlapping checks.
+- Check for signed GitHub metadata when the actual RaceDash control is loaded, shown or revisited from another SimHub section; no last-check cooldown on navigation. Coalesce overlapping checks.
 - Schedule a check two seconds after initialization, with recovery attempts at 12 and 45 seconds when no newer verified release is known. Keep the five-minute background schedule even if the plugin is not visible.
 - Add a lightweight, loaded-view activation pulse to repaint a changed update state even if an event was missed; no repeated network request or repaint on unchanged pulses.
 - Log the trigger of each check (startup, startup retry, startup final retry, view, periodic, manual). Add activation and revision regression tests to the developer verifier.
@@ -106,7 +118,7 @@
 
 - Fetch the signed GitHub metadata pair via a new cache-busting identifier for each attempt. Retry once when a signature mismatch may indicate publication during a check; never use unsigned metadata.
 - Keep the last verified version and full changelog visible while checking or after a failed check. Use a 30-second network cancellation deadline and independent UI-state watchdog; ignore any late worker completion. Enable installation only after a successful check.
-- Observe the loaded RaceDeck settings root for both update surfaces, rather than the initially collapsed banner. Check at startup, on reopening settings when stale, and every five minutes while SimHub runs. Retain version-based Skip.
+- Observe the loaded RaceDash settings root for both update surfaces, rather than the initially collapsed banner. Check at startup, on reopening settings when stale, and every five minutes while SimHub runs. Retain version-based Skip.
 - Update status, timestamp and buttons on the UI dispatcher. Batch changelog text into sections to avoid rebuilding thousands of WPF inline elements; retain the entire history.
 - Tighten the transparent sidebar logo frame to make the existing mark slightly larger, maintaining the proportions and native SimHub sidebar layout.
 - Preserve the RC9-tested portable installation, backup, signature/SHA-256 verification, and normal SimHub restart mechanism. Device functions, licensing and personal settings are unchanged.
@@ -125,8 +137,8 @@
 - Replace the header and sidebar branding with the actual GitHub preview artwork, signature red, and contrast-aware header backing. The device picture, version badges and native device illustration are retained.
 - Device Settings, Add-ons and Updates tabs have equal fixed widths.
 - Get a License returns to the enabled Free state immediately when Pro is removed. Until a real checkout URL is configured, clicking it displays an informative message.
-- Add Troubleshooting in place of the local repo row, Export Log and an initially collapsed Show Log with recent RaceDeck log entries. Export includes limited recent logs with common credential patterns redacted; no automatic sending.
-- Preserve full release history, version-based Skip, creator license, profiles, physical transport and Virtual RaceDeck. Windows build and live GitHub testing pending.
+- Add Troubleshooting in place of the local repo row, Export Log and an initially collapsed Show Log with recent RaceDash log entries. Export includes limited recent logs with common credential patterns redacted; no automatic sending.
+- Preserve full release history, version-based Skip, creator license, profiles, physical transport and Virtual RaceDash. Windows build and live GitHub testing pending.
 
 ## 1.0.0-RC7 — controlled local update test
 
@@ -140,7 +152,7 @@
 
 ## 1.0.0-RC5 — startup update notification and complete release history
 
-- Automatically check signed local release metadata on a background worker when SimHub initializes RaceDeck.
+- Automatically check signed local release metadata on a background worker when SimHub initializes RaceDash.
 - Show an independent themed update notification below the tabs for newer releases, in Free and Pro, without a startup pop-up.
 - Skip persists the specific release version across SimHub restarts; only a newer release can trigger the notification again. Manual checks and updates remain available.
 - Share availability, progress and failures between the banner and Updates tab; both use the same confirmed, verified installation/restart workflow.
@@ -154,8 +166,8 @@
 
 ## 1.0.0-RC3 — private release candidate
 
-- Creator public RSA license anchor; live Free/Pro header, status, registered holder, Add-on entitlement and Virtual RaceDeck refresh on license import/removal.
-- Amber FREE and green PRO badges; License File, RaceDeck Version and License Status rows; disabled Get a License placeholder until secure PayPal checkout is configured.
+- Creator public RSA license anchor; live Free/Pro header, status, registered holder, Add-on entitlement and Virtual RaceDash refresh on license import/removal.
+- Amber FREE and green PRO badges; License File, RaceDash Version and License Status rows; disabled Get a License placeholder until secure PayPal checkout is configured.
 - Correct shared dual chase and comet phase wrapping independently of theme color and brightness. Physical transport remains unchanged.
 - Add the built-in Screen Off action (toggles soft display off/on); preserve existing idle sleep.
 - Open App uses the exact Windows shell catalog identity and its default launch verb, not a guessed executable path. Existing ambiguous assignments may need reconfiguration.
@@ -165,8 +177,8 @@
 ## 1.0.0-RC2 — internal release candidate
 
 - RGB: SimHub theme matching changes only the effective color, preserving animation, Off and selected brightness. Rainbow modes retain their own colors.
-- Virtual RaceDeck: use pushed SimHub properties, per-instance non-cached frame binding, unique atomic high-quality JPEG frames, monotonic 40 ms target cadence and 25 ms coalescing of staggered native frames. Same shell, aspect ratio, hit zones and shared clock; no auxiliary screen text or new controls.
-- Use the native dashboard next/previous action counters to invoke RaceDeck's existing page navigation through two Pro-gated actions. Keep the existing wheel bindings and native menu, including Reload and Change.
+- Virtual RaceDash: use pushed SimHub properties, per-instance non-cached frame binding, unique atomic high-quality JPEG frames, monotonic 40 ms target cadence and 25 ms coalescing of staggered native frames. Same shell, aspect ratio, hit zones and shared clock; no auxiliary screen text or new controls.
+- Use the native dashboard next/previous action counters to invoke RaceDash's existing page navigation through two Pro-gated actions. Keep the existing wheel bindings and native menu, including Reload and Change.
 - Options: virtual toggle and approved single-paragraph note, startup warning, then License Management. Consistent FREE/PRO badge style in header and panel; separate lifetime status and registered holder. Stock RC2 still trusts the RC test signing key.
 - License issuer utility is delivered separately for the developer; it is not added to the redistributable. Existing transport batching and HID commands are unchanged. Browser performance and Windows compatibility remain test gates.
 
@@ -174,14 +186,14 @@
 
 - Signed lifetime RC Pro entitlement; Free by default, green PRO badge on activation.
 - Built-in Home Assistant for both editions; external API 1/2 add-ons gated by Pro, existing profiles preserved.
-- SimHub-native Virtual RaceDeck dashboard with full shared shell, RGB rendering, a single synchronized image and 15 native touch-action areas. No extra server.
+- SimHub-native Virtual RaceDash dashboard with full shared shell, RGB rendering, a single synchronized image and 15 native touch-action areas. No extra server.
 - Standalone logical device and mirrored operation; RC taps are momentary pulses.
 - Installer and portable builder include the dashboard. Windows compilation and regression testing pending.
 
 ## v0.9.148 — Portable release builder and reorder contrast
 
 - Adds `utilities/Build-Redistributable.cmd` (with its PowerShell implementation). On Windows, build the versioned, verified drop-in ZIP directly from the current source and the existing SimHub/.NET Framework references. No installation, process restart or personal-profile access is performed.
-- Release payload: RaceDeckPlugin.dll, DevicesLogos, RaceDeckRuntime (default wallpaper, restart helper, instructions and license/icon notices). The separate matching source ZIP contains the build inputs. No SimHub binaries, installed add-ons, personal settings, debug logs, profiles or old vendor DateTime sandbox files are bundled.
+- Release payload: RaceDashPlugin.dll, DevicesLogos, RaceDashRuntime (default wallpaper, restart helper, instructions and license/icon notices). The separate matching source ZIP contains the build inputs. No SimHub binaries, installed add-ons, personal settings, debug logs, profiles or old vendor DateTime sandbox files are bundled.
 - Between Explorer pages and Add-on categories, the reorder marker uses a neutral light gray in dark themes or dark gray in light themes, based on the host window background/foreground. Individual actions inside expanded Add-ons keep the SimHub accent color. Source dimming and thickness are unchanged.
 - Based on v0.9.147, confirmed working by the user; simultaneous telemetry flashing and its refresh rate also confirmed satisfactory. No transport or refresh changes, existing installer/build scripts untouched.
 - Windows compilation and testing of the release utility are pending. See docs/V0.9.148-TEST.txt and docs/Redistributable.md.
@@ -194,7 +206,7 @@
 
 ## v0.9.146 — Reorder feedback and action-editor gesture isolation
 
-- Show one solid 3-DIP insertion line in the current SimHub accent color while reordering RaceDeck Explorer pages, Add-on categories or individual actions inside an expanded Add-on. The source row/header dims until the drag ends; there is no dashed origin line.
+- Show one solid 3-DIP insertion line in the current SimHub accent color while reordering RaceDash Explorer pages, Add-on categories or individual actions inside an expanded Add-on. The source row/header dims until the drag ends; there is no dashed origin line.
 - Reordering uses sibling list targets (including the spaces between rows). The exact before/after decision used by the indicator also controls insertion. Home remains fixed, nested Explorer folders are not reordered by page grips, and preferences/order identifiers are unchanged. The marker and dimming are removed on release, cancel or invalid target.
 - Action drops now complete the WPF/OLE drag gesture before scheduling a modal configuration window. Every built-in and installed add-on source starts at most one action drag per mouse gesture. Context-menu configuration shares the same single-editor guard.
 - Consume stale deck input during the editor lifetime and through the dispatcher input queue after Save/Cancel. Revalidate the original page and button before deferred assignment. This addresses potential click/drop-through and duplicate opening when Save overlaps an existing action.
@@ -235,7 +247,7 @@
 ## v0.9.141 — Action editor visual polish
 
 - The shared action picker selects the exact dropped or saved action by ID on opening; includes navigation/RGB, API 1 / API 2 actions and Multi Action step types. Initial theme-driven selection changes cannot overwrite the draft.
-- RaceDeck-owned titleless dialog chrome has a 2-DIP border and the same 6-DIP rounded corners as its internal panels. The sidebar and settings panels use a subtle 1-DIP outline.
+- RaceDash-owned titleless dialog chrome has a 2-DIP border and the same 6-DIP rounded corners as its internal panels. The sidebar and settings panels use a subtle 1-DIP outline.
 - All shared color selectors display a centered swatch and “Choose color” on one line, with unchanged 200 × 32 DIP editor control dimensions.
 - All configuration-panel headings use #B0B0B0 with a matching thin divider underneath.
 - The shared action-editor sidebar supplies one centered “Live Preview” caption in light gray wherever an actual preview is present. Internal Multi Action step dialogs without button previews do not show a misleading caption.
@@ -248,37 +260,37 @@
 - Navigation and RGB assignments use the same editor on drag-and-drop and right-click, including destination and brightness controls. Existing native SimHub assignments retained.
 - Home Assistant connection panel first; entity/service controls in General; state appearance separate. Multi Action retains its sequence editing.
 - API 1 / API 2 add-ons retain action IDs and stored settings. Optional API 2 field Section metadata overrides automatic category selection. Only settings already implemented by each renderer are exposed.
-- RaceDeck-owned Add-on messages, restart prompt, application picker, connection dialog and color picker use the same titleless border; OS file/color pickers and emergency native message fallback remain native.
+- RaceDash-owned Add-on messages, restart prompt, application picker, connection dialog and color picker use the same titleless border; OS file/color pickers and emergency native message fallback remain native.
 - Startup banner now says “Configure SimHub buttons under Devices → FIFINE AmpliGame D6.”
 - Transport, button artwork rendering, installed add-on manifests, device settings and SimHub automatic startup remain unchanged. Windows compilation and actual WPF/hardware validation are pending.
 
 ## v0.9.139 — Identification badge legend
 
-- Adds a compact vertical legend with the standard information icon and "RaceDeck badges:" heading directly below "Show RaceDeck button identification badge", within its existing Device Settings group and before the divider and startup warning toggle.
-- The four rows read RaceDeck action, SimHub button, Folder, and Back Button (folder navigation). They reuse the actual 14-DIP deck badge renderer, RD/SH labels, folder glyph, white Undo vector and SimHub accent resource; the 12-DIP muted text matches the existing informational labels.
+- Adds a compact vertical legend with the standard information icon and "RaceDash badges:" heading directly below "Show RaceDash button identification badge", within its existing Device Settings group and before the divider and startup warning toggle.
+- The four rows read RaceDash action, SimHub button, Folder, and Back Button (folder navigation). They reuse the actual 14-DIP deck badge renderer, RD/SH labels, folder glyph, white Undo vector and SimHub accent resource; the 12-DIP muted text matches the existing informational labels.
 - The legend remains visible even when deck identification badges are hidden. No changes to the persisted setting, actual button artwork, other formatting, profiles, add-on API, hardware transport or installer.
 - Based on v0.9.138. Static checks and archive verification completed; Windows compilation and visual/device validation pending.
 
 ## v0.9.138 — Optional identification badges
 
-- Adds "Show RaceDeck button identification badge" as its own Device Settings group immediately before "Do not show warning banner at startup", with the existing standard dividers, row height, toggle dimensions and label alignment.
-- Defaults to enabled, preserving the v0.9.137 display. The setting is saved in the existing local UI preferences and restored when RaceDeck is reopened or SimHub is restarted. The toggle immediately shows or hides all four physical-deck-preview corner badge types: RD, SH, folder and Back. It never alters actual LCD button artwork, existing hover tooltips, button actions, keyboard shortcuts or theme bindings.
+- Adds "Show RaceDash button identification badge" as its own Device Settings group immediately before "Do not show warning banner at startup", with the existing standard dividers, row height, toggle dimensions and label alignment.
+- Defaults to enabled, preserving the v0.9.137 display. The setting is saved in the existing local UI preferences and restored when RaceDash is reopened or SimHub is restarted. The toggle immediately shows or hides all four physical-deck-preview corner badge types: RD, SH, folder and Back. It never alters actual LCD button artwork, existing hover tooltips, button actions, keyboard shortcuts or theme bindings.
 - Based on v0.9.137. No other GUI formatting, USB/telemetry, RGB, profile, add-on API, asset or installer changes. SimHub automatic startup remains enabled after a successful install.
 - Static source, packaging and independent behavior-model checks completed. Windows compilation and visual/device validation remain pending.
 
 ## v0.9.137 — Panel alignment and themed deck badges
 
 - Removes the former Explorer layout wrapper and places Explorer and Add-ons directly in the same grid row, with identical top alignment and a one-way binding to the Add-ons border height. Both panels now use a single calculated height rather than separate height assignments. Existing widths, internal scrolling, margins, colors, fonts, headers, icons and action rows remain unchanged.
-- Keys with no RaceDeck action or folder assignment show the exact tooltip "Button used by SimHub", whether empty or assigned to SimHub. Existing RaceDeck action, folder and reserved Back-button tooltips remain unchanged. Initial and live tooltips use the same stored-assignment logic; profile-preview tooltips are unchanged.
-- Standardizes the four GUI corner badges: RD for any RaceDeck/Add-on action, SH for SimHub-owned or unassigned buttons, the existing folder glyph for folders and a white left-facing vector Undo arrow for Back. Each uses the same original 14×14 DIP badge, position and theme-accent DynamicResource, so theme changes propagate without a plugin restart. Physical LCD artwork and Explorer artwork are unchanged.
+- Keys with no RaceDash action or folder assignment show the exact tooltip "Button used by SimHub", whether empty or assigned to SimHub. Existing RaceDash action, folder and reserved Back-button tooltips remain unchanged. Initial and live tooltips use the same stored-assignment logic; profile-preview tooltips are unchanged.
+- Standardizes the four GUI corner badges: RD for any RaceDash/Add-on action, SH for SimHub-owned or unassigned buttons, the existing folder glyph for folders and a white left-facing vector Undo arrow for Back. Each uses the same original 14×14 DIP badge, position and theme-accent DynamicResource, so theme changes propagate without a plugin restart. Physical LCD artwork and Explorer artwork are unchanged.
 - Based on v0.9.136. No USB transport, keyboard/context menu behavior, other GUI formatting, add-on API/rendering, assets or installer changes. Automatic SimHub startup remains in Install.cmd.
 - Static checks and independent layout/tooltip behavior-model tests completed. Windows compilation and visual/device verification pending.
 
 ## v0.9.136 — Action button context menus
 
-- Moves Configure Action and Delete Action to the right-click menu of each RaceDeck action button in the deck preview, using the same native context-menu style introduced for page indicators. The clicked key is selected and its exact page ID is captured. Existing configuration dialogs, add-on types, and double-click/drag navigation behavior remain intact.
+- Moves Configure Action and Delete Action to the right-click menu of each RaceDash action button in the deck preview, using the same native context-menu style introduced for page indicators. The clicked key is selected and its exact page ID is captured. Existing configuration dialogs, add-on types, and double-click/drag navigation behavior remain intact.
 - Press Delete with an eligible action selected and the deck preview focused to use the same removal operation as the context menu. Both paths ask for confirmation and revalidate the page and assignment. Holding Delete does not repeat the operation. The former native SimHub action remains intact.
-- Real folders and the reserved Back button remain configurable but are not eligible for the action-deletion shortcut. Real-folder deletion remains in its existing confirmation-protected editor. Empty/native-only buttons and import-preview keys are not treated as RaceDeck actions.
+- Real folders and the reserved Back button remain configurable but are not eligible for the action-deletion shortcut. Real-folder deletion remains in its existing confirmation-protected editor. Empty/native-only buttons and import-preview keys are not treated as RaceDash actions.
 - Removes the two Add-ons footer buttons and changes the existing footer label to "Drag an action onto a button and right click for options". Preserves existing button artwork, styles, sizes, side-panel height matching, Explorer Home icon color, page indicators, and other UI formatting.
 - Install.cmd now launches SimHubWPF.exe from the resolved SimHub installation folder on successful installation and exits without a success pause. If SimHub is already running, it does not launch a duplicate. Failed installations do not start SimHub; a launch failure is identified separately.
 - Based directly on v0.9.135 (and therefore the approved v0.9.128 transport). No display/USB, telemetry, wake/sleep, RGB, add-on rendering, API contract, assets or profile changes. Temporary-background verification remains deferred.
@@ -286,7 +298,7 @@
 
 ## v0.9.135 — Page indicator management (v0.9.128 baseline)
 
-- Removes the Page Management panel and expands RaceDeck Explorer to the full height shared with the Add-ons panel. Explorer Home icon is white; all other existing panel styling, widths, search, tree rows, chevrons, icons, action rows, Device Settings and Add-ons formatting are unchanged.
+- Removes the Page Management panel and expands RaceDash Explorer to the full height shared with the Add-ons panel. Explorer Home icon is white; all other existing panel styling, widths, search, tree rows, chevrons, icons, action rows, Device Settings and Add-ons formatting are unchanged.
 - Places a compact Create Page (+) button immediately after the last live page indicator, using the existing compact Explorer button style. The centered marker row scrolls horizontally only when necessary. Adds "Right click page indicator for options" below it.
 - Right-click any live page indicator to configure that exact page. Non-Home pages also offer Make this page Home and Delete Page. Home cannot be deleted. The existing page dialogs and left-click/arrow navigation are retained. Deletion confirmation identifies the selected page; deleting an inactive page preserves the active page, including an open folder.
 - Profile import preview remains read-only: preview markers have no management menu or +, and the new hint is hidden. All management operations recheck device readiness and the target ID before changes.
@@ -296,7 +308,7 @@
 ## v0.9.128 — LCD transport profiling
 
 - Adds lightweight per-report timing to the synchronized live LCD path. The existing 25 ms window, JPEG quality, packet sizes, packet sequence, write/flush order, and one STP commit remain unchanged.
-- Every five seconds while live updates are occurring (including single-key updates), RaceDeck.log records a `Transport live profile` line with preparation time, staged transfer time, JPEG payload bytes, HID report size/count, data/BAT/STP report counts, host report bytes, total synchronous Write and Flush times, command/data write time, and report write latency statistics.
+- Every five seconds while live updates are occurring (including single-key updates), RaceDash.log records a `Transport live profile` line with preparation time, staged transfer time, JPEG payload bytes, HID report size/count, data/BAT/STP report counts, host report bytes, total synchronous Write and Flush times, command/data write time, and report write latency statistics.
 - Profiling uses monotonic timestamps and in-memory counters, not a per-report disk trace. It is confined to live synchronized transactions; other transport paths run their original code. Full USB tracing can still be enabled separately, but it distorts timing, and the profile records whether tracing was enabled.
 - These are host-side timings, not a direct measurement of physical USB bus utilization or firmware display latency. The diagnostic build does not claim a speed improvement; the next optimization will depend on measured report sizes and write/flush behavior.
 - Device Settings, Add-ons, clock/API functionality, navigation, RGB and wake/restore code are unchanged. v0.9.127 remains the working synchronized rollback reference.
@@ -331,7 +343,7 @@
 
 ## v0.9.124 — Single-row profile controls
 
-- Placed all five Profile Management buttons on one 32-DIP row. Import FIFINE D6 Profile, Import RaceDeck Profile and Export RaceDeck Profile remain aligned with the shared settings column.
+- Placed all five Profile Management buttons on one 32-DIP row. Import FIFINE D6 Profile, Import RaceDash Profile and Export RaceDash Profile remain aligned with the shared settings column.
 - Apply and Cancel are at the far right of the same row, separated from Export by a flexible spacer (minimum 32 DIP). The gap expands when the window has more space. The information note remains immediately below.
 - All eight Device Settings buttons retain the existing shared automatic width and 26-DIP height. Narrow windows can use the existing horizontal scrollbar rather than wrapping, clipping or shrinking text/buttons.
 - Apply remains neutral gray while disabled and theme-accent colored only when enabled. Native import/export and Cancel remain neutral. Profile import/preview handlers and everything else remain unchanged.
@@ -346,8 +358,8 @@
 
 ## v0.9.122 — Clearer startup wallpaper controls
 
-- Renamed Remove to Set to RaceDeck Default and updated the associated information, status and error text.
-- Wallpaper row now reads Browse / Set to RaceDeck Default / Set to Blank. All eight buttons retain the same shared automatic width and height; the longest caption determines the shared width.
+- Renamed Remove to Set to RaceDash Default and updated the associated information, status and error text.
+- Wallpaper row now reads Browse / Set to RaceDash Default / Set to Blank. All eight buttons retain the same shared automatic width and height; the longest caption determines the shared width.
 - Existing wallpaper state behavior is unchanged: the default button clears custom and blank overrides; it remains disabled when the default is already active. No changes to startup rendering, USB transport, profiles, or other configuration controls.
 - Windows compilation and visual/hardware validation pending.
 
@@ -365,7 +377,7 @@
 - Unified the five toggles, startup wallpaper and Profile Management into one Device Settings expander, still expanded by default. Removed the separate Profile Management expander.
 - Five non-wrapping labels in the approved order, using the exact approved wording; shared automatically sized label column and uniform 32-DIP rows, including Sleep Mode.
 - Wallpaper and profile actions align at the same position as the toggles. All seven buttons use the same auto-sized shared width (minimum 120 DIP), and 26-DIP height, with the original 13-DIP button font. No caption wrapping or font-size reduction. Horizontal scrolling is available when the panel is too narrow for the single-row layout.
-- Exact profile captions: Import FIFINE D6 Profile, Import RaceDeck Profile, Export RaceDeck Profile. Apply/Cancel align to the last two slots and remain visible but disabled until a valid FIFINE profile is staged; native profile operations retain their existing confirmation/guard behavior.
+- Exact profile captions: Import FIFINE D6 Profile, Import RaceDash Profile, Export RaceDash Profile. Apply/Cancel align to the last two slots and remain visible but disabled until a valid FIFINE profile is staged; native profile operations retain their existing confirmation/guard behavior.
 - Three matching neutral information rows (RGB mode, wallpaper dimensions/types and FIFINE import). Wallpaper active/default status and thumbnail are available by hovering over the wallpaper row; startup wallpaper rendering and file picker/validation are unchanged. Sleep explanation is now a tooltip.
 - Existing preview navigation, file dialogs, import/export implementation, profile persistence behavior, manual RGB and theme sync, USB transport and action editors are unchanged. No actual profile changes were run in this build environment.
 - Windows compilation and live SimHub layout/behavior testing pending. Existing release-audit profile import persistence warnings still apply: back up local data before testing real import operations.
@@ -373,7 +385,7 @@
 ## v0.9.119 — Match SimHub theme color
 
 - Device Settings: added a matching toggle immediately below Enable RGB Ring control. Default off; preference persists across restarts.
-- When enabled, both the virtual RGB ring and physical RGB output follow SimHub's current AccentColorBrush live, sampled on the UI dispatcher every 500 ms, including when RaceDeck is not displayed. If the brush is not available yet, retain the last resolved theme accent (or use the existing manual output until first resolution).
+- When enabled, both the virtual RGB ring and physical RGB output follow SimHub's current AccentColorBrush live, sampled on the UI dispatcher every 500 ms, including when RaceDash is not displayed. If the brush is not available yet, retain the last resolved theme accent (or use the existing manual output until first resolution).
 - Theme matching uses a solid accent while the ring is on. The existing brightness and On / Off actions continue to work. Manual RGB settings are retained, including the selected effect, and become active again when theme matching is turned off. The existing manual mixer may temporarily preview its draft while open.
 - The option is unavailable while Enable RGB Ring control is off, and keeps its previous checked state. Existing sleep/display behavior and RGB master control remain unchanged.
 - Uses the existing serialized RGB transport and packet deduplication. No new HID commands, mode-switch attempts, USB timing changes, or repeated configuration writes on theme changes.
@@ -381,7 +393,7 @@
 
 ## v0.9.118 — Action editor font size and outline
 
-- All RaceDeck-owned action windows using the shared shell now have a subtle neutral gray, square-corner 1-DIP outline. Fixed 640 × 700 DIP dimensions and title-bar-free layout are unchanged.
+- All RaceDash-owned action windows using the shared shell now have a subtle neutral gray, square-corner 1-DIP outline. Fixed 640 × 700 DIP dimensions and title-bar-free layout are unchanged.
 - Font size dropdowns list whole numbers only, in 1-unit increments. The control is 90 DIP wide and left aligned. Existing supported ranges remain 6–40 for standard appearance and 8–90 for Clock, Calendar and DateTime add-ons.
 - Existing fractional values are rounded to the nearest whole number for the editor draft (e.g. 63.9502754 → 64). Opening or cancelling the editor does not write changes. Save commits the selected size using the existing persistence path.
 - Status label, hardware communication, all action logic, theme bindings, other controls, install scripts and native SimHub editors are unchanged from v0.9.117.
@@ -392,7 +404,7 @@
 v0.9.117 test candidate from user-confirmed v0.9.116.
 - Existing header status updates before loading/import early returns; no new header elements.
 - Shared 640 x 700 DIP title-bar-free, non-resizable action window with fixed Save/Cancel footer, scrollable fields, theme inheritance and existing previews where available.
-- All RaceDeck-owned action editor routes: navigation, RGB, folder/back, Toolbox (app, URL, hotkey, text, Multi Action), Home Assistant, Clock, Calendar and generic DateTime add-ons; nested macro step editor also uses shell.
+- All RaceDash-owned action editor routes: navigation, RGB, folder/back, Toolbox (app, URL, hotkey, text, Multi Action), Home Assistant, Clock, Calendar and generic DateTime add-ons; nested macro step editor also uses shell.
 - Numeric font dropdown preserves existing size ranges (6–40 appearance, 8–90 clock/calendar) and existing fractional selections. Brightness/color sliders unchanged.
 - Existing action-specific fields and persistence logic retained; this is shell standardization, not a unified appearance data model. Native SimHub editors and auxiliary pickers remain unchanged.
 - Windows compilation and physical/UI validation pending.
@@ -415,12 +427,12 @@ v0.9.117 test candidate from user-confirmed v0.9.116.
 
 ## v0.9.112 — Font size selector and title outline
 - Editable font-size dropdown (6–40), font border enable option, separate border color and thickness presets.
-- Optional outline for single-line and multiline RaceDeck titles, including Home Assistant.
+- Optional outline for single-line and multiline RaceDash titles, including Home Assistant.
 - Existing appearance is unchanged when the border is disabled. No changes to action execution, installed add-ons, credentials or USB transport.
 - Windows validation pending.
 
 ## v0.9.111 — Multiline titles
-- Existing RaceDeck title editor supports Enter, selection replacement and multiline editing.
+- Existing RaceDash title editor supports Enter, selection replacement and multiline editing.
 - Measured multiline rendering in folder/custom image, default icon, Toolbox, Navigation, RGB and HA appearances; preserves single-line code paths.
 - Explorer uses single-line labels without modifying the stored title.
 - No changes to Send Text execution or device transport; Windows validation pending.
@@ -525,7 +537,7 @@ v0.9.117 test candidate from user-confirmed v0.9.116.
 
 ## v0.9.94
 
-- Extend existing themed message helper to remaining RaceDeck messages.
+- Extend existing themed message helper to remaining RaceDash messages.
 - Hide calendar-only labels in Digital Clock configuration.
 - Preserve configuration windows and hardware logic. Windows runtime validation pending.
 
@@ -534,7 +546,7 @@ v0.9.117 test candidate from user-confirmed v0.9.116.
 - Existing configuration windows, layout and hardware unchanged. Windows validation pending.
 
 ## v0.9.91 — Add-on naming and icons
-- Rename user-facing RaceDeck extensions and Toolbox to Add-ons.
+- Rename user-facing RaceDash extensions and Toolbox to Add-ons.
 - Optional allowlisted manifest Icon; shared native icon in Add-ons and Add-on Management.
 - Preserve legacy IDs, preferences, package format and hardware behavior.
 
@@ -661,7 +673,7 @@ See V0.9.39-TEST.txt.
 - No new physical RGB commands.
 - Windows compilation and runtime testing pending.
 
-# RaceDeck changelog
+# RaceDash changelog
 
 ## 0.9.18 — supplied baseline
 - Correct native text font units and fit complete words; reimport required to regenerate drawings.
