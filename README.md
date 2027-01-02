@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Unofficial SimHub integration for the FIFINE AmpliGame D6 Stream Dock</strong><br>
+  <strong>Unofficial SimHub integration for the FIFINE AmpliGame D6 Stream Controller Deck</strong><br>
   Make your stream dock part of your sim racing setup — or use a touchscreen with Virtual RaceDeck.
 </p>
 
@@ -14,7 +14,7 @@
   <a href="https://github.com/mmoraes80/racedeck-plugin/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
-> **RaceDeck 1.0.0-RC21 — release candidate.** Currently in testing. Features and availability may change before the first public release.
+> **RaceDeck 1.0.0-RC22 — release candidate.** Currently in testing. Features and availability may change before the first public release.
 
 ## One RaceDeck. Two ways to use it.
 
@@ -33,7 +33,7 @@
 
 - **SimHub integration** — Map buttons in SimHub's Devices and use SimHub actions and telemetry-driven graphics on your LCD keys.
 - **RaceDeck Explorer** — Organize independent scenes, pages and nested folders, reorder them with drag and drop, set a home page and manage layouts from one place.
-- **Scenes** — Switch between complete layouts, assign scenes to SimHub-detected games, or navigate them manually with native scene actions. Synchronized Virtual RaceDeck mirrors the physical layout; independent Virtual RaceDeck has its own scenes.
+- **Scenes** — Switch between complete layouts, assign scenes to SimHub-detected games, or navigate them manually with native scene actions. Duplicate and transfer pages between scenes and independent devices. Synchronized Virtual RaceDeck mirrors the physical layout; independent Virtual RaceDeck has its own scenes.
 - **Personalization** — Customize button pictures, titles, fonts, outlines and alignment in a consistent action editor with live preview.
 - **RGB ring and power management** — Choose colors, brightness and effects, follow the SimHub theme, and configure sleep and screen-off behavior.
 - **Built-in Toolbox** — Open apps, files and URLs, send hotkeys or text, chain actions, and control Home Assistant.
