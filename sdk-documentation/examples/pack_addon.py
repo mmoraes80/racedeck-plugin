@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pack one authored JSON manifest. RaceDeck performs authoritative API validation."""
+"""Pack one authored JSON manifest. RaceDash performs authoritative API validation."""
 import argparse
 import json
 from pathlib import Path
@@ -11,7 +11,7 @@ p.add_argument("output", type=Path)
 a = p.parse_args()
 data = json.loads(a.manifest.read_text(encoding="utf-8-sig"))
 if not isinstance(data, dict) or data.get("Api") not in (1, 2):
-    p.error("Expected a RaceDeck API 1 or 2 manifest")
+    p.error("Expected a RaceDash API 1 or 2 manifest")
 if a.output.suffix.lower() != ".rdplugin":
     p.error("Output must have the .rdplugin extension")
 raw = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
