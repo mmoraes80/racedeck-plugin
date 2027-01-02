@@ -40,13 +40,13 @@
 - **Media Controls** — Play/pause, stop and skip tracks, adjust or mute Windows system volume and show its live level. Playback state is reflected on compatible Windows media sessions.
 - **Profiles and updates** — Import FIFINE D6 and RaceDeck profiles, export layouts, and check for RaceDeck releases from within SimHub.
 
-## Free and Pro
+## FREE and PRO
 
 Enjoy the complete physical RaceDeck experience for free, including the external add-on ecosystem and developer SDK. RaceDeck Pro unlocks Virtual RaceDeck, effectively adding another device.
 
 | Feature | Free | Pro |
 | :--- | :---: | :---: |
-| FIFINE AmpliGame D6 / SimHub integration | ✓ | ✓ |
+| FIFINE AmpliGame D6 Stream Controller Deck / SimHub integration | ✓ | ✓ |
 | Live telemetry, scenes, pages and folders | ✓ | ✓ |
 | Built-in Toolbox, Media Controls and Home Assistant | ✓ | ✓ |
 | Button customization, RGB and profiles | ✓ | ✓ |
@@ -54,7 +54,7 @@ Enjoy the complete physical RaceDeck experience for free, including the external
 | Community-developed add-ons / SDK and API 2.0 | ✓ | ✓ |
 | Virtual RaceDeck (synchronized or independent) | — | ✓ |
 
-**RaceDeck Pro is planned as a one-time purchase with a lifetime personal license. Unlimited personal installations are allowed; a fresh installation may require a new activation.**
+**RaceDeck PRO is planned as a one-time purchase with a lifetime personal license. Unlimited personal installations are allowed; a fresh installation may require a new activation.**
 
 During release-candidate testing, contact the RaceDeck community for licensing information. Public purchase and checkout details will be announced separately.
 
