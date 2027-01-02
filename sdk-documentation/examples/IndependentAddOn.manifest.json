@@ -218,5 +218,9 @@
         }
       ]
     }
-  ]
+  ],
+  "UpdateSchema": 1,
+  "Author": "MM SimRacing",
+  "Repository": "https://github.com/mmoraes80/racedash-plugin",
+  "UpdateBranch": "main"
 }
