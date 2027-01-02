@@ -1,3 +1,13 @@
+## 1.0.0-RC23 — RaceDash rebrand and migration
+
+- RaceDash replaces the previous public name across the plugin, explorer, license UI, default wallpaper, Virtual RaceDash metadata and repository links. The RD badge and controller icon remain recognizable. GitHub repository is now `mmoraes80/racedash-plugin`.
+- Signed transition package keeps the precise RC22 asset/assembly layout so existing installations can receive the rebrand. Retain the original signing key, native device/control IDs, profile/add-on format and licensing product identifier. On startup, verify a copied user configuration in the new RaceDash data directory; archive the former directory after the previous updater exits. Archive only known obsolete installer files, without removing the active bridge or other SimHub files. Existing destination conflicts are non-destructive.
+- Set Volume uses the speaker/waves icon; Volume Level uses the original three-bar icon.
+- Fit the profile import/export row to the available width with half-width Apply/Cancel controls; disable the horizontal scrollbar in Options and the import preview.
+- Add-ons manager has distinct, alphabetical Built-in Add-ons and Community Add-ons cards. Update FIFINE AmpliGame D6 Stream Controller Deck wording.
+- Populate the editable scene game chooser from SimHub's game catalog, detected installations first; match game name or stable game code. Add native per-device Previous Scene, Next Scene, Go to Default Scene and named scene mappings in Devices > Controls, routing virtual controls to the active virtual context.
+- No signing key regeneration, license repurchase or add-on reinstalls intended. Windows package compilation, redirect compatibility and live SimHub migration/device tests remain required.
+
 ## 1.0.0-RC22 — Explorer refinement, page transfers and branding
 
 - RaceDeck Explorer automatically sizes to visible labels with available viewport limits. Theme-accent device headers; lighter gray scenes; dark gray pages/folders; only outer device groups have a thin neutral border. Leaf pages show a white page icon; parent pages/folders have a branching plus/minus icon. Device radio, Home marker, selected state and drag handles retained.
