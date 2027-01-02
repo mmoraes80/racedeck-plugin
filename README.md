@@ -14,7 +14,7 @@
   <a href="https://github.com/mmoraes80/racedash-plugin/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
-> **RaceDash 1.0.0-beta3 — beta release.** Update directly from beta2 using the signed RaceDash updater. Older pre-beta installations require a one-time manual migration. Features may change before the first stable release.
+> **RaceDash 1.0.0-beta4 — beta release.** Update directly from beta3 using the signed RaceDash updater. Older pre-beta installations require a one-time manual migration. Features may change before the first stable release. Digital Clock 1.2.4 adds individual text padding; update RaceDash to beta4 before updating the clock.
 
 ## One RaceDash. Two ways to use it.
 
@@ -73,7 +73,7 @@ RaceDash is designed to grow with its community. Import compatible `.rdplugin` p
 
 **Requirements:** Windows with SimHub installed, and a FIFINE AmpliGame D6 for physical operation. Virtual RaceDash requires Pro and a device able to open SimHub Dash Studio.
 
-1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download [RaceDash-v1.0.0-beta3.zip](https://github.com/mmoraes80/racedash-plugin/releases/download/v1.0.0-beta3/RaceDash-v1.0.0-beta3.zip), or use the Updates tab if beta1 or beta2 is installed.
+1. Open [GitHub Releases](https://github.com/mmoraes80/racedash-plugin/releases) and download [RaceDash-v1.0.0-beta4.zip](https://github.com/mmoraes80/racedash-plugin/releases/download/v1.0.0-beta4/RaceDash-v1.0.0-beta4.zip), or use the Updates tab if beta1, beta2 or beta3 is installed.
 2. Completely exit SimHub and close the FIFINE companion software if it controls the device. If upgrading from a previous release, back up your settings and remove the previous plugin DLL, runtime folder and virtual dashboard template before installing the new baseline.
 3. Extract the compiled portable ZIP into the SimHub installation folder, preserving the structure of the DLL and bundled folders.
 4. Start SimHub, open RaceDash and enable the device. Configure the buttons, add-ons and options.

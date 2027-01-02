@@ -1,3 +1,9 @@
+## 1.0.0-beta4 — independent text padding for declarative add-ons
+
+- Add optional left, right, top and bottom padding expressions to API 2 actions, defaulting to the existing 5 logical pixels on each side. All alignment, auto-fit, overlap checking, previews and live faces use the same content rectangle; legacy manifests retain the original rendering.
+- Digital Clock 1.2.4 adds the four independent settings and Reset Padding in Appearance across all seven clock display actions. All existing action and field IDs remain unchanged.
+- Update SDK documentation and retain the beta3 signed update and restart verification workflow. Virtual XL remains pending.
+
 ## 1.0.0-beta3 — action testing, virtual full screen and publisher automation
 
 - Add Run Action as a separate context-menu group for assigned executable RaceDash actions, using the existing device dispatch path and verifying scene, page and saved assignment before execution.

@@ -1,7 +1,7 @@
 {
   "Schema": 1,
   "Id": "digital-clock",
-  "Version": "1.2.3",
-  "Package": "RaceDash.DigitalClock-v1.2.3.rdplugin",
-  "Sha256": "8c6dda445deaaa16b5523cf571a4dfd4d64df85f731f3e03e33c2af963e49106"
+  "Version": "1.2.4",
+  "Package": "RaceDash.DigitalClock-v1.2.4.rdplugin",
+  "Sha256": "b5ee8fe35f7accd794b276d420d29d5ce81d050ba7c33f0039ddefc11c6564dd"
 }

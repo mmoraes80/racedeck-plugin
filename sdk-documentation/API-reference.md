@@ -53,6 +53,31 @@ unnecessarily discard settings.
 | font | String | System font dropdown |
 | color | #RRGGBB string | Shared RaceDash color picker |
 
+### Optional action padding (RaceDash 1.0.0-beta4+)
+
+An API 2 action can include a shared content rectangle for all visible text
+layers. Each side accepts an integer expression from 0–45 logical pixels on
+the 105×105 face. Missing sides default to 5, exactly matching earlier hosts.
+The background still fills the entire key. Auto-fit and horizontal/vertical
+alignment use the padded rectangle; overlap detection uses the same geometry.
+For a dedicated Appearance → Padding group with Reset Padding, set the
+corresponding integer fields' optional Section to "Padding".
+
+Example action property: 
+
+```json
+"Padding": {
+  "Left": {"Field": "PaddingLeft"},
+  "Right": {"Field": "PaddingRight"},
+  "Top": {"Field": "PaddingTop"},
+  "Bottom": {"Field": "PaddingBottom"}
+}
+```
+
+Use integer field defaults of 5 to preserve existing layouts. Older hosts
+ignore the optional action property; users need beta4 or later to see padding
+take effect.
+
 ### Layers and expressions
 
 Each layer supplies these expressions: `Text` (up to 128 characters),
@@ -92,7 +117,7 @@ page cache and live button source.
 ## Authoring and testing
 
 See `examples/IndependentAddOn.manifest.json` and
-`examples/DigitalClock-v1.2.3.manifest.json` for complete examples.
+`examples/DigitalClock-v1.2.4.manifest.json` for complete examples.
 The example package is included for testing a new third-party ID.
 To build your own package, edit a copy of the example, give it your own
 unique Id and version, then package it with the provided

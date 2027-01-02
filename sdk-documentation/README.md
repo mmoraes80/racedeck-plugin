@@ -9,7 +9,7 @@ Create community Add-ons for RaceDash using the declarative Add-on API 2.0. The 
 - [Full API reference](API-reference.md)
 - [Independent Add-on example](examples/IndependentAddOn.manifest.json)
 - [Download the ready-to-import example](examples/IndependentAddOn-v1.0.0.rdplugin)
-- [Digital Clock v1.2.3 example manifest](examples/DigitalClock-v1.2.3.manifest.json)
+- [Digital Clock v1.2.4 example manifest](examples/DigitalClock-v1.2.4.manifest.json) — adjustable padding requires beta4 or later
 - [Python packaging utility](examples/pack_addon.py)
 
 The interactive guide includes a searchable navigation menu, worked examples, and a step-by-step Add-on builder that exports both JSON and a ready-to-import .rdplugin. It works locally by opening index.html and on GitHub Pages.
