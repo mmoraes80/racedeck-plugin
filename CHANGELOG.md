@@ -1,3 +1,13 @@
+## 1.0.0-RC22 — Explorer refinement, page transfers and branding
+
+- RaceDeck Explorer automatically sizes to visible labels with available viewport limits. Theme-accent device headers; lighter gray scenes; dark gray pages/folders; only outer device groups have a thin neutral border. Leaf pages show a white page icon; parent pages/folders have a branching plus/minus icon. Device radio, Home marker, selected state and drag handles retained.
+- Add-ons use matching neutral outlined categories, theme-colored headers without redundant arrows, and borderless action rows. Click the header to expand/collapse. Preserve icon and text alignment, sizes and drag grips.
+- Duplicate Page, Move to Scene and Copy to Scene from Explorer and page indicator context menus; drag page grips to reorder or transfer, Ctrl-drag to copy. Independent physical/virtual scenes can exchange pages. Save native button JSON, RaceDeck assignments, nested folders and appearance; assign unique destination page IDs and remap self-links. Moves retain recovery data and never remove an active Home page. Destination-dependent links and separate SimHub mappings may need review.
+- Use a crossed speaker for Mute, state-aware button icon, a dial and target percentage for Set Volume, and a speaker with current volume percentage for Volume Level.
+- Theme-aware RaceDeck wordmark with “Your race. Your controls.”, aligned tagline and adjusted icon size. Exact FIFINE AmpliGame D6 Stream Controller Deck subtitle and description. Companion GitHub and SDK branding assets updated.
+- Resolve the configured GitHub branch to one immutable commit before retrieving both signed metadata files. Retain signature, release-tag, asset digest and package verification. New commit timing diagnostics and parser/URI checks; GitHub propagation and rate restrictions can still delay discovery.
+- Creator licensing, publisher identity, Free Add-ons/SDK policy, and existing transport unchanged. Windows compilation and live device acceptance testing required.
+
 ## 1.0.0-RC21 — Scenes, Media Controls and open add-on ecosystem
 
 - Add device-specific Scenes above pages and folders in RaceDeck Explorer. Preserve original RC20 layout and native IDs as the initial Default scene; new scenes use separate layout roots and native host IDs. The independent virtual device has a separate scene catalog; synchronized virtual shares the physical catalog.
