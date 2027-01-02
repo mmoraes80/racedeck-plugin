@@ -20,12 +20,12 @@
 
 <table>
 <tr>
-<td width="30%" align="center"><img src="assets/fifine-d6.png" width="150" alt="FIFINE AmpliGame D6 physical stream dock"></td>
-<td><strong>RaceDash</strong><br>Connect your FIFINE AmpliGame D6 to SimHub. Control its 15 LCD buttons and RGB ring, organize your scenes, pages and folders and display live racing information.</td>
+<td width="30%" align="center"><img src="assets/fifine-d6.png" width="150" alt="FIFINE AmpliGame D6 physical stream dock"><br><strong>FIFINE AmpliGame D6<br>Stream Controller Deck</strong></td>
+<td><strong>RaceDash</strong><br>Connect your FIFINE AmpliGame D6 Stream Controller Deck to SimHub. Control its 15 LCD buttons and RGB ring, organize your scenes, pages and folders and display live racing information.</td>
 </tr>
 <tr>
 <td align="center"><img src="assets/virtual-racedash.png" width="150" alt="Virtual RaceDash logo"><br><strong>Virtual RaceDash</strong><br>PRO</td>
-<td>Open RaceDash on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own scenes, pages, actions and settings. No physical D6 is required for virtual operation.</td>
+<td>Open a Virtual RaceDash on a tablet, phone or touchscreen via SimHub Dash Studio. Mirror the physical layout or configure an independent virtual device with its own scenes, pages, actions and settings. No physical device is required for virtual operation.</td>
 </tr>
 </table>
 
@@ -38,15 +38,15 @@
 - **RGB ring and power management** — Choose colors, brightness and effects, follow the SimHub theme, and configure sleep and screen-off behavior.
 - **Built-in Toolbox** — Open apps, files and URLs, send hotkeys or text, chain actions, and control Home Assistant.
 - **Media Controls** — Play/pause, stop and skip tracks, adjust or mute Windows system volume and show its live level. Playback state is reflected on compatible Windows media sessions.
-- **Profiles and updates** — Import FIFINE D6 and RaceDash profiles, export layouts, and check for RaceDash releases from within SimHub.
+- **Profiles and updates** — Import original FIFINE and RaceDash profiles, export layouts, and check for RaceDash releases from within SimHub.
 
 ## Free and Pro
 
 Enjoy the complete physical RaceDash experience for free, including the external add-on ecosystem and developer SDK. RaceDash Pro unlocks Virtual RaceDash, effectively adding another device.
 
-| Feature | Free | Pro |
+| Feature | FREE | PRO |
 | :--- | :---: | :---: |
-| FIFINE AmpliGame D6 / SimHub integration | ✓ | ✓ |
+| FIFINE AmpliGame D6 Stream Controller Deck / SimHub integration | ✓ | ✓ |
 | Live telemetry, scenes, pages and folders | ✓ | ✓ |
 | Built-in Toolbox, Media Controls and Home Assistant | ✓ | ✓ |
 | Button customization, RGB and profiles | ✓ | ✓ |
